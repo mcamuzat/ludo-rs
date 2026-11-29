@@ -217,3 +217,18 @@ fn the_game_ends_at_eleven_points() {
     assert_eq!(s.phase, Phase::Over);
     assert!(TexasDemons::outcome(&s).is_some());
 }
+
+/// The board reads the round's end in camelCase (`fromHands`): a
+/// snake_case field crashed the page once the first round was over.
+#[test]
+fn the_round_end_reaches_the_board_in_camel_case() {
+    let mut s = table(&["9-2 8-8", "2-3 7-7", "2-4 6-6", "2-5 3-3"], 1, 0);
+    s.tricks = vec![5, 0];
+    for (seat, tile) in [(0, "9-2"), (1, "3-2"), (2, "4-2"), (3, "5-2")] {
+        play(&mut s, seat, tile);
+    }
+    let view = serde_json::to_value(TexasDemons::view(&s, Viewer::Seat(Seat(0)))).unwrap();
+    let end = &view["lastRound"];
+    assert!(end["fromHands"].is_array(), "{end}");
+    assert!(end.get("from_hands").is_none(), "{end}");
+}

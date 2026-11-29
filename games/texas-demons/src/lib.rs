@@ -208,6 +208,7 @@ pub enum Reason {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct RoundEnd {
     /// The winning side (0 or 1).
     pub winner: u8,
