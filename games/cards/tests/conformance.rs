@@ -89,3 +89,9 @@ fn cobras_conforms_at_every_table_size() {
     };
     check::<Cobras>(&hidden, 2, 3, 79);
 }
+
+#[test]
+fn nein_nimmt_conforms() {
+    use cards::nein_nimmt::{Config as NeinConfig, NeinNimmt};
+    check::<NeinNimmt>(&NeinConfig::default(), 2, 30, 61);
+}

@@ -88,3 +88,14 @@
 .cb-basket { margin: 2px 0; }
 .cb-seed { display: flex; align-items: center; gap: 4px; justify-content: center; }
 .cb-kings { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding-top: 8px; }
+/* Nein Nimmt!: strawmen (a face-up card on a face-down one), three rows in the centre. */
+.nn-strawmen { display: flex; gap: 6px; justify-content: center; margin: 4px 0; }
+.nn-stack { position: relative; display: inline-flex; width: 30px; height: 46px; align-items: flex-start; }
+.nn-stack .playing-card { position: relative; z-index: 1; }
+.nn-down { position: absolute; left: 2px; top: 5px; width: 28px; height: 40px; border-radius: 6px; border: 1px solid var(--face-line); background: repeating-linear-gradient(45deg, #7a2e2a 0 4px, #8f3a34 4px 8px); }
+.nn-empty { width: 28px; height: 40px; border: 1px dashed var(--face-line); border-radius: 6px; opacity: 0.4; }
+.nn-captured { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; max-width: 240px; margin: 4px auto; }
+.nn-rows { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; margin: 6px auto; width: fit-content; }
+.nn-row { display: flex; gap: 3px; align-items: center; padding: 2px 4px; border-radius: 6px; min-height: 44px; }
+.nn-row.choice { outline: 2px solid var(--brass); }
+.nn-row button { margin-left: 6px; }

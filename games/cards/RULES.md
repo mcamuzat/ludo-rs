@@ -22,6 +22,9 @@ Sources :
 - **[K]** Chris et Suzanne Zinsli, *Cobras Rules v3* (Cardboard Edison,
   2017), pages 1 à 9, et son print-and-play (copies de l'utilisateur, hors
   dépôt), consultés le 2026-10-31.
+- **[N]** John Owen, *Nein Nimmt!* v1.3 (fiche d'une page, domaine public,
+  mise à jour le 2024-10-25 ; copie de l'utilisateur `Nein Nimmt!.pdf`, hors
+  dépôt), consultée le 2026-11-29.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -310,3 +313,54 @@ de [K] n'est pas repris.
   sa carte fixe la couleur.
 - [K] Il prend sa part des cobras (perdue), peut gagner un pli sans marquer
   et ouvre alors le suivant. Il ne commence jamais une manche.
+
+## Nein Nimmt! (`cards-nein-nimmt`, 2 joueurs)
+
+Pas de spec séparée : la fiche [N] tient sur une page.
+
+### Matériel et donne
+
+- [N] 36 cartes, du 6 à l'as dans les quatre couleurs ; ordre 6 7 8 9 10 V
+  D R A. Le 9 vaut −3 points, toute autre carte +1.
+- [N] Trois cartes retournées au centre forment trois rangées d'une carte ;
+  un 9 retourné à ce moment est écarté (face visible) et remplacé, jusqu'à
+  trois rangées sans 9.
+- [N] Chacun reçoit quatre cartes face cachée en ligne, puis une carte face
+  visible sur chacune (les « hommes de paille », qui prolongent la main),
+  puis sept cartes en main. Le reste (au plus trois cartes) est écarté face
+  cachée.
+- ❓ [N] laisse choisir le donneur : le siège 1 donne, le siège 0 (non
+  donneur) ouvre le premier pli. Une seule donne par partie.
+- Personne, pas même son propriétaire, ne voit une carte face cachée
+  d'homme de paille avant qu'elle soit retournée.
+
+### Plis
+
+- [N] On joue une carte de sa main ou un homme de paille visible. L'autre
+  doit fournir la couleur s'il le peut (main et hommes de paille visibles
+  compris), sinon il joue ce qu'il veut.
+- [N] La plus haute carte gagne, quelle que soit sa couleur ; à rang égal,
+  la seconde carte jouée gagne.
+- [N] Une carte cachée découverte pendant le pli reste cachée jusqu'à la
+  fin du tour (pli et placements) : elle n'est pas jouable dans ce pli.
+
+### Placement
+
+- [N] Le perdant du pli place d'abord sa carte, puis le gagnant la sienne,
+  selon les règles de 6 qui prend : sur la rangée dont la dernière carte
+  est la plus proche en dessous ; si deux rangées sont à égalité, le joueur
+  choisit (le choix ne se pose qu'alors).
+- [N] Quatrième carte : le joueur prend les trois cartes de la rangée, sa
+  carte en commence une nouvelle.
+- [N] Carte inférieure **ou égale** à toutes les dernières cartes : le
+  joueur choisit une rangée, la prend entière et la remplace par sa carte.
+- [N] Les cartes prises vont face cachée devant leur joueur. Choix du
+  site : elles restent visibles des deux joueurs, comme les points (tout
+  le monde a vu les rangées).
+- [N] Le gagnant du pli ouvre le suivant.
+
+### Fin
+
+- [N] Après le 15ᵉ pli et ses placements. Le plus petit total gagne ;
+  l'égalité est une partie nulle. Les cartes restées au centre ne comptent
+  pas.

@@ -111,6 +111,14 @@ pub fn pack_32() -> Vec<Card> {
         .collect()
 }
 
+/// The stripped pack of 36: six to ace.
+pub fn pack_36() -> Vec<Card> {
+    pack_52()
+        .into_iter()
+        .filter(|c| c.rank() >= Some(Rank::Six))
+        .collect()
+}
+
 pub fn pack_54() -> Vec<Card> {
     let mut pack = pack_52();
     pack.extend([Card::Joker, Card::Joker]);
@@ -215,6 +223,9 @@ mod tests {
         let piquet = pack_32();
         assert_eq!(piquet.len(), 32);
         assert!(piquet.iter().all(|c| c.rank() >= Some(Rank::Seven)));
+        let stripped = pack_36();
+        assert_eq!(stripped.len(), 36);
+        assert!(stripped.iter().all(|c| c.rank() >= Some(Rank::Six)));
         let with_jokers = pack_54();
         assert_eq!(with_jokers.len(), 54);
         assert_eq!(with_jokers.iter().filter(|&&c| c == Card::Joker).count(), 2);
