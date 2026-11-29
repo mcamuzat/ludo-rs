@@ -54,6 +54,7 @@ static ENEMY_CHOCOLATIER: GameEntry<enemy_chocolatier::EnemyChocolatier> = GameE
 static KUROTE: GameEntry<kurote::Kurote> = GameEntry::new();
 static FIVE_BY_FIFTEEN: GameEntry<five_by_fifteen::FiveByFifteen> = GameEntry::new();
 static WU_HSING: GameEntry<wu_hsing::WuHsing> = GameEntry::new();
+static TEXAS_DEMONS: GameEntry<texas_demons::TexasDemons> = GameEntry::new();
 
 pub static GAMES: &[&dyn AnyGame] = &[
     &YAVALATH,
@@ -107,6 +108,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &KUROTE,
     &FIVE_BY_FIFTEEN,
     &WU_HSING,
+    &TEXAS_DEMONS,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
@@ -174,6 +176,11 @@ mod tests {
             find("tigre-euphrate-cartes").unwrap().player_counts(),
             vec![2, 3, 4]
         );
+    }
+
+    #[test]
+    fn texas_demons_is_for_two_or_four() {
+        assert_eq!(find("texas-demons").unwrap().player_counts(), vec![2, 4]);
     }
 
     #[test]

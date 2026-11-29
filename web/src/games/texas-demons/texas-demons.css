@@ -1,0 +1,23 @@
+/* Texas Demons: ivory dominoes, trumps edged in brass, Demons (doubles) in red. */
+.td-domino { display: inline-flex; flex-direction: column; width: 30px; height: 56px; padding: 0; border: 1px solid var(--face-line); border-radius: 5px; background: var(--face); color: #1f2421; font: 800 1rem/1 var(--f-display); box-shadow: 0 1px 2px rgb(0 0 0 / 25%); overflow: hidden; }
+.td-domino span { flex: 1; display: flex; align-items: center; justify-content: center; }
+.td-domino span + span { border-top: 1px solid var(--face-line); }
+.td-domino.trump { outline: 2px solid var(--brass); outline-offset: -2px; }
+.td-domino.demon { color: #b3261e; }
+.td-domino.small { width: 22px; height: 40px; font-size: 0.75rem; }
+.td-domino.dimmed { opacity: 0.45; }
+.td-domino.playable { cursor: pointer; transition: transform 0.12s; }
+.td-domino.playable:hover { transform: translateY(-4px); }
+.td-domino.selected, .td-domino.selected:hover { transform: translateY(-8px); box-shadow: 0 0 0 2px var(--brass); }
+.td-hand { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; padding-top: 10px; }
+.td-trick { display: flex; gap: 10px; justify-content: center; align-items: flex-end; min-height: 76px; }
+.td-trick figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.td-bones { display: flex; gap: 4px; justify-content: center; margin: 4px 0; }
+.td-stack { position: relative; display: inline-flex; width: 24px; height: 46px; }
+.td-stack .td-domino { position: relative; z-index: 1; }
+.td-down { position: absolute; left: 2px; top: 5px; width: 22px; height: 40px; border-radius: 5px; border: 1px solid var(--face-line); background: repeating-linear-gradient(45deg, #2a4a3a 0 4px, #335a47 4px 8px); }
+.td-score { margin: 4px auto; border-collapse: collapse; font-size: 0.85rem; }
+.td-score th, .td-score td { padding: 2px 6px; text-align: center; }
+.td-demons { display: flex; gap: 2px; flex-wrap: wrap; max-width: 200px; min-height: 40px; }
+.td-trump { color: var(--brass); font-size: 1.2rem; }
+.td-leaders { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }

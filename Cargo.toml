@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/ludo-core", "crates/ludo-registry", "crates/ludo-cli", "crates/ludo-wasm", "games/yavalath", "games/riichi", "games/pairs", "games/cards", "games/pennywise", "games/bantu", "games/monad", "games/volltreffer", "games/black-vienna", "games/cryptide", "games/black-pot", "games/manoever", "games/siberian-dice", "games/black-hole", "games/corporation", "games/twixt", "games/tigre-euphrate", "games/enemy-chocolatier", "games/kurote", "games/five-by-fifteen", "games/wu-hsing", "games/tigre-euphrate-cartes"]
+members = ["crates/ludo-core", "crates/ludo-registry", "crates/ludo-cli", "crates/ludo-wasm", "games/yavalath", "games/riichi", "games/pairs", "games/cards", "games/pennywise", "games/bantu", "games/monad", "games/volltreffer", "games/black-vienna", "games/cryptide", "games/black-pot", "games/manoever", "games/siberian-dice", "games/black-hole", "games/corporation", "games/twixt", "games/tigre-euphrate", "games/enemy-chocolatier", "games/kurote", "games/five-by-fifteen", "games/wu-hsing", "games/tigre-euphrate-cartes", "games/texas-demons"]
 resolver = "2"
 
 [workspace.package]
@@ -19,6 +19,7 @@ bantu = { path = "games/bantu" }
 riichi = { path = "games/riichi" }
 pairs = { path = "games/pairs" }
 cards = { path = "games/cards" }
+texas-demons = { path = "games/texas-demons" }
 pennywise = { path = "games/pennywise" }
 monad = { path = "games/monad" }
 volltreffer = { path = "games/volltreffer" }

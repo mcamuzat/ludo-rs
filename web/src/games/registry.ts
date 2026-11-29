@@ -4,6 +4,8 @@ import { DavidGoliathBoard } from "./cards/david-goliath/Board";
 import { DAVID_GOLIATH_RULES } from "./cards/david-goliath/rules";
 import { CobrasBoard } from "./cards/cobras/Board";
 import { NeinNimmtBoard } from "./cards/nein-nimmt/Board";
+import { TexasDemonsBoard } from "./texas-demons/Board";
+import { TEXAS_DEMONS_RULES } from "./texas-demons/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { COBRAS_RULES } from "./cards/cobras/rules";
 import { HattrickBoard } from "./cards/hattrick/Board";
@@ -190,6 +192,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "cards-david-goliath", family: "modern", Board: DavidGoliathBoard, rules: DAVID_GOLIATH_RULES },
   { id: "cards-cobras", family: "modern", Board: CobrasBoard, rules: COBRAS_RULES },
   { id: "cards-nein-nimmt", family: "modern", Board: NeinNimmtBoard, rules: NEIN_NIMMT_RULES },
+  { id: "texas-demons", family: "modern", Board: TexasDemonsBoard, rules: TEXAS_DEMONS_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];
 
