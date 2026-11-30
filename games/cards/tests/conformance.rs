@@ -95,3 +95,9 @@ fn nein_nimmt_conforms() {
     use cards::nein_nimmt::{Config as NeinConfig, NeinNimmt};
     check::<NeinNimmt>(&NeinConfig::default(), 2, 30, 61);
 }
+
+#[test]
+fn crisps_conforms() {
+    use cards::crisps::{Config as CrispsConfig, Crisps};
+    check::<Crisps>(&CrispsConfig::default(), 2, 30, 83);
+}

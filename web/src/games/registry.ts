@@ -7,6 +7,8 @@ import { NeinNimmtBoard } from "./cards/nein-nimmt/Board";
 import { TexasDemonsBoard } from "./texas-demons/Board";
 import { TEXAS_DEMONS_RULES } from "./texas-demons/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
+import { CrispsBoard } from "./cards/crisps/Board";
+import { CRISPS_RULES } from "./cards/crisps/rules";
 import { COBRAS_RULES } from "./cards/cobras/rules";
 import { HattrickBoard } from "./cards/hattrick/Board";
 import { HATTRICK_RULES } from "./cards/hattrick/rules";
@@ -192,6 +194,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "cards-david-goliath", family: "modern", Board: DavidGoliathBoard, rules: DAVID_GOLIATH_RULES },
   { id: "cards-cobras", family: "modern", Board: CobrasBoard, rules: COBRAS_RULES },
   { id: "cards-nein-nimmt", family: "modern", Board: NeinNimmtBoard, rules: NEIN_NIMMT_RULES },
+  { id: "cards-crisps", family: "modern", Board: CrispsBoard, rules: CRISPS_RULES },
   { id: "texas-demons", family: "modern", Board: TexasDemonsBoard, rules: TEXAS_DEMONS_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];

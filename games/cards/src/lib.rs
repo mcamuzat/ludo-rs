@@ -1,9 +1,10 @@
 //! Card games, most of them played with a French-suited pack (`deck.rs`);
-//! Hattrick, David & Goliath and Cobras have their own; Nein Nimmt! uses the
-//! stripped pack of 36. Rules and their sources: RULES.md.
+//! Hattrick, David & Goliath, Cobras and Crisps! have their own; Nein Nimmt!
+//! uses the stripped pack of 36. Rules and their sources: RULES.md.
 
 pub mod cobras;
 pub mod collusion;
+pub mod crisps;
 pub mod david_goliath;
 pub mod deck;
 pub mod hattrick;
@@ -13,6 +14,7 @@ pub mod president;
 
 pub use cobras::Cobras;
 pub use collusion::Collusion;
+pub use crisps::Crisps;
 pub use david_goliath::DavidGoliath;
 pub use hattrick::Hattrick;
 pub use lamarckian::Lamarckian;

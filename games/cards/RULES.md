@@ -25,6 +25,9 @@ Sources :
 - **[N]** John Owen, *Nein Nimmt!* v1.3 (fiche d'une page, domaine public,
   mise à jour le 2024-10-25 ; copie de l'utilisateur `Nein Nimmt!.pdf`, hors
   dépôt), consultée le 2026-11-29.
+- **[X]** Shreesh Bhat, *Crisps!* rules 1.0, web version (8 pages en 4 ;
+  copie de l'utilisateur `Crisps_rules_-_1.0_web_version.pdf`, hors dépôt),
+  consultée le 2026-11-30.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -364,3 +367,51 @@ Pas de spec séparée : la fiche [N] tient sur une page.
 - [N] Après le 15ᵉ pli et ses placements. Le plus petit total gagne ;
   l'égalité est une partie nulle. Les cartes restées au centre ne comptent
   pas.
+
+## Crisps! (`cards-crisps`, 2 joueurs)
+
+Pas de spec séparée : la règle [X] tient en huit petites pages.
+
+### Matériel et donne
+
+- [X] 40 cartes sans couleur : 1 à 9 et C (la plus forte), quatre de chaque.
+- [X] Chaque donne : mélange, 12 cartes chacun, le reste forme la pioche ; les
+  4 cartes du dessus sont écartées face cachée pour la donne (personne ne les
+  voit), puis une carte est retournée à côté de la pioche (11 restent dessous).
+- ❓ [X] fait commencer la première donne au joueur « le plus affamé » : le
+  siège 0. Ensuite, le plus petit score commence ; à égalité, celui qui n'a
+  pas commencé la donne précédente.
+
+### Manches
+
+- [X] Celui qui commence la manche doit jouer une combinaison, standard ou
+  spéciale. Ensuite chacun à son tour joue une combinaison égale ou plus
+  forte que la précédente, ou passe.
+- [X] Standard : carte seule, paire, suite (au moins 3 rangs consécutifs),
+  escalier (au moins 2 paires consécutives) ; pas de C dans une suite ni un
+  escalier. Spéciale : brelan, carré.
+- [X] Une standard suit une standard de même type et de même longueur, de
+  rang égal ou supérieur (la plus basse carte compare les suites et les
+  escaliers).
+- [X] Une spéciale se joue sur un C seul ou une paire de C, sur une spéciale
+  plus longue (le carré bat tout brelan), ou sur une spéciale de même
+  longueur et de rang **strictement** supérieur. Rien de standard ne suit
+  une spéciale (déduit de « même type »).
+- [X] Passer termine la manche ; les cartes jouées sont écartées.
+
+### Pioche
+
+- [X] Après un passe, celui qui n'a pas passé choisit la carte visible ou
+  celle du dessus de la pioche ; celui qui a passé prend l'autre. Une
+  nouvelle carte est retournée, et celui qui n'a pas passé ouvre la manche
+  suivante.
+- [X] Pioche vide : plus de carte retournée ni prise pendant cette donne.
+  (Avec 11 cartes sous la carte visible, la pioche se vide exactement au
+  sixième passe.)
+- Choix du site : une carte visible prise reste connue des deux joueurs
+  tant qu'elle n'est pas jouée (affichée « connue » ; l'IA en tient compte).
+
+### Fin
+
+- [X] Qui joue sa dernière carte termine aussitôt la donne (sans piocher)
+  et marque 1 point. Le premier à 3 points gagne.
