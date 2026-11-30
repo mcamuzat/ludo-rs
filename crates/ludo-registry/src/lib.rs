@@ -36,6 +36,7 @@ static CARDS_DAVID_GOLIATH: GameEntry<cards::DavidGoliath> = GameEntry::new();
 static CARDS_COBRAS: GameEntry<cards::Cobras> = GameEntry::new();
 static CARDS_NEIN_NIMMT: GameEntry<cards::NeinNimmt> = GameEntry::new();
 static CARDS_CRISPS: GameEntry<cards::Crisps> = GameEntry::new();
+static CARDS_GACHAPON: GameEntry<cards::Gachapon> = GameEntry::new();
 static PENNYWISE: GameEntry<pennywise::Pennywise> = GameEntry::new();
 static BANTU: GameEntry<bantu::Bantu> = GameEntry::new();
 static MONAD: GameEntry<monad::Monad> = GameEntry::new();
@@ -92,6 +93,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &CARDS_COBRAS,
     &CARDS_NEIN_NIMMT,
     &CARDS_CRISPS,
+    &CARDS_GACHAPON,
     &PENNYWISE,
     &BANTU,
     &MONAD,
@@ -183,6 +185,14 @@ mod tests {
     #[test]
     fn texas_demons_is_for_two_or_four() {
         assert_eq!(find("texas-demons").unwrap().player_counts(), vec![2, 4]);
+    }
+
+    #[test]
+    fn gachapon_is_for_two_to_four() {
+        assert_eq!(
+            find("cards-gachapon-trick").unwrap().player_counts(),
+            vec![2, 3, 4]
+        );
     }
 
     #[test]

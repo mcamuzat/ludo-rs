@@ -114,3 +114,26 @@
 .crisps-combo { display: inline-flex; gap: 2px; }
 .crisps-known { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; justify-content: center; margin: 4px 0; }
 .crisps-actions { display: flex; gap: 8px; justify-content: center; margin: 8px 0; }
+/* Gachapon Trick: toy cards in seven colours. */
+.gc-card { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 42px; height: 60px; padding: 0; border: 2px solid var(--gc, #888); border-radius: 7px; background: #fbf6ec; color: var(--gc, #444); font: 800 0.8rem/1 var(--f-display); box-shadow: 0 1px 2px rgb(0 0 0 / 30%); }
+.gc-card .gc-toy { font-size: 1.35rem; line-height: 1; }
+.gc-card.small { width: 26px; height: 36px; border-width: 1px; font-size: 0.55rem; vertical-align: middle; }
+.gc-card.small .gc-toy { font-size: 0.85rem; }
+.gc-card.s0 { --gc: #d4413f; }
+.gc-card.s1 { --gc: #3f8f47; }
+.gc-card.s2 { --gc: #3a67bf; }
+.gc-card.s3 { --gc: #c9a01e; }
+.gc-card.s4 { --gc: #2aa2c4; }
+.gc-card.s5 { --gc: #a93a96; }
+.gc-card.s6 { --gc: #7d7d7d; }
+.gc-card.refund { --gc: #222; background: #f1e8d4; }
+.gc-card.dimmed { opacity: 0.45; }
+.gc-card.playable { cursor: pointer; transition: transform 0.12s; }
+.gc-card.playable:hover { transform: translateY(-4px); }
+.gc-status { display: flex; gap: 8px; justify-content: center; align-items: center; margin: 2px 0; font-weight: 600; }
+.gc-out { opacity: 0.7; font-style: italic; }
+.gc-badge { padding: 0 6px; border-radius: 8px; background: var(--brass, #c9a227); color: #1f2421; font-size: 0.75rem; }
+.gc-collection { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; justify-content: center; max-width: 240px; margin: 4px auto; }
+.gc-offer { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 6px 0; }
+.gc-history { margin: 8px auto; border-collapse: collapse; font-size: 0.85rem; }
+.gc-history th, .gc-history td { padding: 2px 8px; text-align: center; }

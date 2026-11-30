@@ -101,3 +101,16 @@ fn crisps_conforms() {
     use cards::crisps::{Config as CrispsConfig, Crisps};
     check::<Crisps>(&CrispsConfig::default(), 2, 30, 83);
 }
+
+#[test]
+fn gachapon_conforms_at_every_table_size() {
+    use cards::gachapon::{Config as GachaConfig, Gachapon};
+    for players in 2..=4u8 {
+        check::<Gachapon>(
+            &GachaConfig::default(),
+            players,
+            10,
+            90 + u64::from(players),
+        );
+    }
+}

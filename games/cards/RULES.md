@@ -28,6 +28,9 @@ Sources :
 - **[X]** Shreesh Bhat, *Crisps!* rules 1.0, web version (8 pages en 4 ;
   copie de l'utilisateur `Crisps_rules_-_1.0_web_version.pdf`, hors dépôt),
   consultée le 2026-11-30.
+- **[G]** Daniel Newman, *Gachapon Trick* rulebook (2 pages de 4 panneaux ;
+  copie de l'utilisateur `Gachapon_Trick_Rulebook.pdf`, hors dépôt),
+  consultée le 2026-11-30.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -415,3 +418,68 @@ Pas de spec séparée : la règle [X] tient en huit petites pages.
 
 - [X] Qui joue sa dernière carte termine aussitôt la donne (sans piocher)
   et marque 1 point. Le premier à 3 points gagne.
+
+## Gachapon Trick (`cards-gachapon-trick`, 2 à 4 joueurs)
+
+Pas de spec séparée : la règle [G] tient sur deux pages.
+
+### Matériel et donne
+
+- [G] 49 cartes Jouet : 7 couleurs, 7 prix (¥200 à ¥800), 7 jouets, chacun
+  une fois par couleur et une fois par prix. Le tableau « Deck makeup » est
+  un carré latin : en partant de ¥800, la ligne rouge donne sanglier,
+  grenouille, moaï, chat, moto, fantôme, robot, et chaque ligne suivante
+  (vert, bleu, jaune, cyan, magenta, gris) décale d'une colonne. Les noms
+  des jouets sont ceux du site, d'après les dessins.
+- [G] 10 cartes chacun (12 à 3 joueurs) ; la carte Remboursement est mélangée
+  au reste, qui forme la pioche face cachée. ¥5000 chacun.
+- [G] À 2 joueurs : ¥8000, 10 cartes en main et une pioche personnelle de
+  10 cartes chacun (personne ne la voit), la pioche commune avec la carte
+  Remboursement (10 cartes).
+- ❓ [G] ne dit pas qui entame la première manche : le siège 0.
+
+### Plis
+
+- [G] L'entame est libre ; chaque joueur suivant doit jouer une couleur déjà
+  présente dans le pli s'il le peut, sinon ce qu'il veut.
+- [G] La plus haute carte de la couleur la plus représentée gagne ; si
+  plusieurs couleurs sont à égalité, la plus haute carte de ces couleurs ;
+  à rang égal, la carte jouée le plus tard.
+- [G] À 2 joueurs : quatre cartes par pli, chacun à son tour ; après le pli,
+  chacun pioche 2 cartes de sa pioche tant qu'elle en a ; l'entame alterne
+  d'un pli à l'autre.
+
+### Achats
+
+- [G] Le gagnant doit acheter au moins une carte du pli (à son prix), peut en
+  acheter d'autres, et une fois par pli la carte du dessus de la pioche pour
+  ¥500. Les cartes non achetées sont défaussées.
+- Choix du site : la carte du dessus ne peut pas être achetée avant une
+  carte du pli si elle laisse le gagnant sans de quoi payer la moins chère.
+- [G] Un gagnant qui ne peut payer aucune carte du pli passe la victoire à la
+  carte suivante de la couleur gagnante, ou à la carte suivante tout court
+  s'il n'y avait pas de majorité ; ❓ une fois la couleur gagnante épuisée,
+  aux autres cartes par rang ; ❓ si personne ne peut payer, le pli est
+  défaussé et sa carte gagnante entame.
+- [G] Le gagnant du pli (après transfert) entame le suivant ; s'il est sorti,
+  l'entame passe au joueur suivant dans le sens horaire.
+- [G] À ¥0 ou ¥100 en fin de tour, un joueur sort de la manche et défausse sa
+  main (face cachée, comme sa pioche à 2 joueurs). Il marque quand même.
+- [G] S'il ne reste qu'un joueur, il peut acheter les cartes de sa main et,
+  une fois, la carte du dessus ; la manche se termine alors.
+- [G] La carte Remboursement, tirée en achetant la carte du dessus, reste à
+  son joueur (visible de tous) jusqu'à la fin de la manche : il peut la
+  défausser avec un jouet de sa collection pour récupérer le prix de ce
+  jouet. Choix du site : à n'importe laquelle de ses décisions, et en fin de
+  manche avant le décompte ; inutilisée, elle ne vaut rien.
+
+### Décompte et fin
+
+- [G] En fin de manche (mains vides, ou dernier joueur servi) : n jouets
+  identiques valent n² points ; 1 point par ¥200 restant (arrondi en
+  dessous) ; 5 points si l'on n'a rien dépensé de la manche.
+- [G] Nouvelle manche avec la même mise en place et l'argent de départ ; le
+  plus de points entame, une égalité se tranchant à pierre-feuille-ciseaux
+  (ici au hasard).
+- [G] Après 3 manches, le plus de points gagne ; à égalité, le plus d'argent
+  restant (fin de la dernière manche) ; égalité complète : ex aequo.
