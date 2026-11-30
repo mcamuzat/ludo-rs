@@ -31,6 +31,11 @@ Sources :
 - **[G]** Daniel Newman, *Gachapon Trick* rulebook (2 pages de 4 panneaux ;
   copie de l'utilisateur `Gachapon_Trick_Rulebook.pdf`, hors dépôt),
   consultée le 2026-11-30.
+- **[I]** Taiki Shinzawa, *Inflation!*, règle anglaise (copie de
+  l'utilisateur `Inflation.pdf`, hors dépôt), consultée le 2026-11-30.
+- **[B]** Taiki Shinzawa, *American Book Shop*, règle anglaise 1.2,
+  traduction William Harvey (copie de l'utilisateur
+  `AmericanBookShop_English_1.2.pdf`, hors dépôt), consultée le 2026-11-30.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -483,3 +488,79 @@ Pas de spec séparée : la règle [G] tient sur deux pages.
   (ici au hasard).
 - [G] Après 3 manches, le plus de points gagne ; à égalité, le plus d'argent
   restant (fin de la dernière manche) ; égalité complète : ex aequo.
+
+## Inflation! (`cards-inflation`, 3 ou 4 joueurs)
+
+Pas de spec séparée : la règle [I] tient sur quatre pages.
+
+### Matériel, donne et annonces
+
+- [I] 55 cartes sans couleur : un 1, deux 2, … dix 10. 12 cartes chacun ;
+  le reste est écarté face cachée.
+- ❓ [I] ne dit pas qui donne la première manche : le dernier siège, pour que
+  le siège 0 annonce et entame en premier. La donne tourne ensuite d'un
+  siège par manche.
+- [I] À partir de la gauche du donneur, chacun annonce de 0 à 12 plis
+  (annonces publiques, une seule fois).
+
+### Plis
+
+- [I] La gauche du donneur entame le premier pli, le gagnant les suivants.
+  L'entame est libre ; qui tient le même nombre que l'entame doit le jouer,
+  sinon il joue ce qu'il veut.
+- [I] Chaque carte jouée reste devant son joueur, à gauche des précédentes :
+  7 puis 6 se lisent 67, puis 3 donne 367. Un 10 vaut 10 tant qu'il est le
+  dernier posé, puis seulement 0 (5, 10 → 105 ; puis 6 → 605).
+- [I] Le plus grand nombre prend le pli ; à égalité, le joueur qui a joué le
+  plus tard dans le pli.
+
+### Décompte et fin
+
+- [I] Annonce exacte : 2 points par pli. Sinon 1 point par pli, sauf le
+  joueur qui a fait le plus de plis sans réussir son annonce : 0. À égalité
+  pour le plus de plis, c'est celui qui a gagné un pli le plus tard qui
+  marque 0. ❓ Seuls comptent ici ceux qui ont manqué leur annonce : un
+  joueur à égalité qui l'a réussie marque ses 2 points par pli, et les
+  autres à égalité qui l'ont manquée marquent 1 point par pli.
+- [I] Autant de manches que de joueurs ; le plus de points gagne (égalité :
+  ex aequo).
+
+## American Bookshop (`cards-american-bookshop`, 3 à 5 joueurs)
+
+Pas de spec séparée : la règle [B] tient sur deux pages.
+
+### Matériel et donne
+
+- [B] 52 cartes : quatre couleurs (beige, vert, bleu, rouge) de 13 cartes,
+  deux 0 et une de chaque valeur de 1 à 11. À 3 joueurs, sans le rouge.
+- [B] Tout est distribué également ; le reste (2 cartes à 5 joueurs) est
+  écarté face cachée pour la manche.
+- ❓ [B] laisse choisir le premier donneur : le siège 0.
+
+### Plis
+
+- [B] Le donneur joue une carte ; les autres, dans le sens horaire, doivent
+  fournir sa couleur s'ils le peuvent.
+- [B] Dès que la somme des cartes du pli atteint ou dépasse la limite (14 à
+  3 joueurs, 16 à 4, 17 à 5), le joueur qui vient de jouer prend tout le
+  pli ; les suivants ne jouent pas. (L'exemple de la règle écrit « limite
+  13 » pour un pli de 13 non gagné : coquille, la limite à 3 est 14.)
+- [B] Sinon, la plus haute carte de la couleur du donneur prend le pli ; deux
+  0 à égalité : le premier posé.
+- [B] Le gagnant devient donneur du pli suivant.
+
+### Fin de manche
+
+- [B] Dès qu'un joueur pose sa dernière carte, le pli en cours se termine
+  normalement ; puis tous ceux qui ont encore des cartes choisissent en
+  même temps, face cachée, des cartes de leur main à ajouter à leurs gains
+  (révélées ensemble). Choix du site : on les ajoute une à une puis on
+  termine ; les autres ne voient ni lesquelles ni combien avant la
+  révélation.
+- [B] Chaque carte gagnée vaut −1 ; qui a strictement le plus de cartes d'une
+  couleur marque +1 par carte de cette couleur. À égalité pour le plus, ces
+  cartes restent à −1.
+- [B] Le meilleur score de la manche choisit le donneur suivant (lui-même
+  compris). À égalité, le joueur à égalité le plus proche du donneur dans
+  le sens horaire (❓ le donneur de la manche compte en premier).
+- [B] Autant de manches que de joueurs ; le plus de points gagne.

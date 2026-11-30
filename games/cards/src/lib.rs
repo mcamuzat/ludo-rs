@@ -1,7 +1,8 @@
 //! Card games, most of them played with a French-suited pack (`deck.rs`);
-//! Hattrick, David & Goliath, Cobras, Crisps! and Gachapon Trick have their
-//! own; Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
+//! Hattrick, David & Goliath, Cobras, Crisps!, Gachapon Trick, Inflation! and
+//! American Bookshop have their own; Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
 
+pub mod bookshop;
 pub mod cobras;
 pub mod collusion;
 pub mod crisps;
@@ -9,16 +10,19 @@ pub mod david_goliath;
 pub mod deck;
 pub mod gachapon;
 pub mod hattrick;
+pub mod inflation;
 pub mod lamarckian;
 pub mod nein_nimmt;
 pub mod president;
 
+pub use bookshop::Bookshop;
 pub use cobras::Cobras;
 pub use collusion::Collusion;
 pub use crisps::Crisps;
 pub use david_goliath::DavidGoliath;
 pub use gachapon::Gachapon;
 pub use hattrick::Hattrick;
+pub use inflation::Inflation;
 pub use lamarckian::Lamarckian;
 pub use nein_nimmt::NeinNimmt;
 pub use president::President;

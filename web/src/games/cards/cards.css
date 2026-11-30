@@ -137,3 +137,27 @@
 .gc-offer { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 6px 0; }
 .gc-history { margin: 8px auto; border-collapse: collapse; font-size: 0.85rem; }
 .gc-history th, .gc-history td { padding: 2px 8px; text-align: center; }
+/* Inflation!: suitless numbers 1 to 10; played cards read right to left. */
+.in-card { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 54px; padding: 0; border: 1px solid #b9c4d0; border-radius: 6px; background: #f4f7fb; color: #234; font: 800 1.25rem/1 var(--f-display); box-shadow: 0 1px 2px rgb(0 0 0 / 30%); }
+.in-card.v10 { background: #f6d77c; color: #5a3b06; border-color: #c9a227; }
+.in-card.small { width: 22px; height: 32px; font-size: 0.75rem; }
+.in-card.faded { opacity: 0.6; }
+.in-card.dimmed { opacity: 0.45; }
+.in-card.playable { cursor: pointer; transition: transform 0.12s; }
+.in-card.playable:hover { transform: translateY(-4px); }
+.in-row { display: flex; gap: 2px; align-items: center; justify-content: center; flex-wrap: wrap; max-width: 260px; margin: 4px auto; }
+.in-number { margin-left: 6px; font-variant-numeric: tabular-nums; }
+.in-bids { flex-wrap: wrap; }
+/* American Bookshop: four colours of books, 0 to 11. */
+.bk-card { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 54px; padding: 0; border: 2px solid var(--bk); border-radius: 5px; background: #fbf6ec; color: var(--bk); font: 800 1.2rem/1 var(--f-display); box-shadow: inset 6px 0 0 var(--bk), 0 1px 2px rgb(0 0 0 / 30%); }
+.bk-card.s0 { --bk: #a8865a; }
+.bk-card.s1 { --bk: #3f8a4f; }
+.bk-card.s2 { --bk: #3a64ad; }
+.bk-card.s3 { --bk: #c0413b; }
+.bk-card.small { width: 22px; height: 32px; font-size: 0.72rem; border-width: 1px; box-shadow: inset 3px 0 0 var(--bk); }
+.bk-card.dimmed { opacity: 0.45; }
+.bk-card.playable { cursor: pointer; transition: transform 0.12s; }
+.bk-card.playable:hover { transform: translateY(-4px); }
+.bk-won { display: flex; flex-direction: column; gap: 2px; align-items: center; margin: 4px 0; }
+.bk-line { display: flex; flex-wrap: wrap; gap: 1px; align-items: center; justify-content: center; }
+.bk-sum { font-weight: 700; text-align: center; margin: 4px 0; }

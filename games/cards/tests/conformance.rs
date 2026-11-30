@@ -114,3 +114,29 @@ fn gachapon_conforms_at_every_table_size() {
         );
     }
 }
+
+#[test]
+fn inflation_conforms_at_every_table_size() {
+    use cards::inflation::{Config as InflationConfig, Inflation};
+    for players in 3..=4u8 {
+        check::<Inflation>(
+            &InflationConfig::default(),
+            players,
+            8,
+            110 + u64::from(players),
+        );
+    }
+}
+
+#[test]
+fn american_bookshop_conforms_at_every_table_size() {
+    use cards::bookshop::{Bookshop, Config as BookshopConfig};
+    for players in 3..=5u8 {
+        check::<Bookshop>(
+            &BookshopConfig::default(),
+            players,
+            8,
+            120 + u64::from(players),
+        );
+    }
+}

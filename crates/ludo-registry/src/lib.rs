@@ -37,6 +37,8 @@ static CARDS_COBRAS: GameEntry<cards::Cobras> = GameEntry::new();
 static CARDS_NEIN_NIMMT: GameEntry<cards::NeinNimmt> = GameEntry::new();
 static CARDS_CRISPS: GameEntry<cards::Crisps> = GameEntry::new();
 static CARDS_GACHAPON: GameEntry<cards::Gachapon> = GameEntry::new();
+static CARDS_INFLATION: GameEntry<cards::Inflation> = GameEntry::new();
+static CARDS_BOOKSHOP: GameEntry<cards::Bookshop> = GameEntry::new();
 static PENNYWISE: GameEntry<pennywise::Pennywise> = GameEntry::new();
 static BANTU: GameEntry<bantu::Bantu> = GameEntry::new();
 static MONAD: GameEntry<monad::Monad> = GameEntry::new();
@@ -94,6 +96,8 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &CARDS_NEIN_NIMMT,
     &CARDS_CRISPS,
     &CARDS_GACHAPON,
+    &CARDS_INFLATION,
+    &CARDS_BOOKSHOP,
     &PENNYWISE,
     &BANTU,
     &MONAD,
@@ -192,6 +196,19 @@ mod tests {
         assert_eq!(
             find("cards-gachapon-trick").unwrap().player_counts(),
             vec![2, 3, 4]
+        );
+    }
+
+    #[test]
+    fn inflation_is_for_three_or_four() {
+        assert_eq!(find("cards-inflation").unwrap().player_counts(), vec![3, 4]);
+    }
+
+    #[test]
+    fn american_bookshop_is_for_three_to_five() {
+        assert_eq!(
+            find("cards-american-bookshop").unwrap().player_counts(),
+            vec![3, 4, 5]
         );
     }
 
