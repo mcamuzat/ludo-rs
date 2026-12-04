@@ -1,0 +1,12 @@
+.sy { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.sy-seats { border-collapse: collapse; }
+.sy-seats th, .sy-seats td { padding: 4px 9px; text-align: left; vertical-align: middle; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.sy-seats tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.sy-seats tr.out { opacity: 0.5; }
+.sy-row { display: flex; gap: 4px; flex-wrap: wrap; }
+.sy-die { display: inline-block; padding: 2px 6px; border-radius: 6px; border: 2px solid #10141c; background: #fffdf6; color: #10141c; font-size: 0.85em; }
+.sy-boulder { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #8a8178; color: #fffdf6; font-weight: 700; border: 2px solid #10141c; }
+.sy-small { font-size: 0.8em; opacity: 0.75; font-weight: 400; }
+.sy-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.sy-log { margin: 0; padding: 6px 12px; list-style: none; font-size: 0.9em; opacity: 0.85; }
+.sy-log li:last-child { font-weight: 600; }

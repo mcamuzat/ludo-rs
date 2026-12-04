@@ -40,6 +40,13 @@ Sources :
   anglaise (6 pages ; copie de l'utilisateur `Hodge_Podge_Dodgeball_(1).pdf`,
   hors dépôt), consultée le 2026-12-04. Le jeu n'est jamais sorti ; le site
   ne reprend que la mécanique et le titre, sans le thème ni les illustrations.
+- **[F]** Jürgen Kraal, *Auf falscher Fährte* (Berliner Spielkarten, 2001),
+  traduction anglaise de Pitt Crandlemire (« Auf_falscher_Fahrte.doc »,
+  non copiée dans ce dépôt).
+- **[M]** Mike Fitzgerald, *Diamonds*, règle anglaise (Stronghold Games, 2014,
+  8 pages ; copie de l'utilisateur `DiamondsPQ.pdf`, hors dépôt), consultée
+  le 2026-12-04. Les actions de couleur sont lues sur le tableau de la
+  page 3 (icônes).
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -660,3 +667,138 @@ en place ; ce qu'on a passé à son partenaire est oublié). La recherche ne
 considère une All-Star qu'en 1, en 13 ou à une valeur déjà dans le pli ;
 les simulations jouent bas, sauf en dernier où elles visent l'attrape, et
 s'arrêtent à la fin de la manche (évaluée d'après le point de match).
+
+## Auf falscher Fährte (`cards-faehrte`, 3 ou 4 joueurs)
+
+Source [F].
+
+**Matériel.** Cartes 0 à 12 en quatre couleurs (rouge, jaune, vert,
+bleu), 52 cartes ; à 3 joueurs, seulement 0 à 9 (40 cartes). 13 cartes
+chacun ; à 3 joueurs, la carte restante est montrée à tous puis écartée.
+❓ Le premier donneur est le siège 0. L'atout est rouge au début de la
+partie ; il reste d'une manche à l'autre.
+
+**Carte cachée.** Chacun choisit en même temps une carte de sa main et
+la pose face cachée ; elles sont mélangées en une pile (personne ne sait
+qui a posé quoi). Si leur total est d'au plus 13 (3 joueurs) ou 23 (4
+joueurs), c'est une manche **Moins** (le moins de plis gagne) ; sinon une
+manche **Plus** (le plus de plis gagne). Une carte de la pile est
+retournée après les plis 3, 4 et 5 (3 joueurs) ou 2, 3, 4 et 5 (4
+joueurs).
+
+**Plis.** Le joueur à gauche du donneur entame. Il faut fournir la
+couleur demandée ; sinon on joue ce qu'on veut, atout compris. Le plus
+fort atout gagne, sinon la plus forte carte de la couleur demandée ; un 0
+peut gagner. Le gagnant entame le pli suivant.
+
+**Changer d'atout.** Quand chacun a encore 4 cartes, le joueur en plus
+mauvaise posture (le moins de plis en manche Plus, le plus en manche
+Moins) peut remplacer l'atout par une autre couleur. S'ils sont plusieurs
+à égalité, personne ne change.
+
+**Points.** À 4 joueurs 4, 3, 2, 0 points selon la place ; à 3, 3, 2, 0.
+Les ex aequo prennent les points de leur place, mais ceux qui sont (ex
+aequo) derniers marquent 0 : si tout le monde a autant de plis, personne
+ne marque. Le joueur qui a entamé devient donneur. On joue deux fois plus
+de manches que de joueurs ; le plus haut total gagne, ❓ ex aequo à
+égalité.
+
+**Variante jokers (option `jokers`).** Un joker par joueur ; 14 cartes
+chacun. On ne cache jamais un joker. Un joker se joue à tout moment, même
+si l'on peut fournir ; il ne gagne jamais de pli ; un second joker dans le
+même pli est interdit, sauf au dernier pli. Si un joker entame, la carte
+suivante donne la couleur demandée. Après le pli, le joueur du joker peut
+changer l'atout, mais seulement pour les deux premiers jokers de la
+manche ; le changement à 4 cartes n'existe plus. ❓ Un joueur qui n'a plus
+que des jokers alors qu'un joker est déjà dans le pli en joue un quand
+même. ❓ Un pli fait uniquement de jokers va à celui qui l'a entamé.
+
+**Ce que voit chacun.** Sa main, sa carte cachée, les cartes retournées
+de la pile et leur total, les plis de chacun. L'IA (ISMCTS) redistribue
+les autres mains (en respectant les couleurs qu'un joueur n'a pas
+fournies) et les cartes cachées encore face cachée ; ses simulations
+s'arrêtent à la fin de la manche.
+
+## Diamonds (`cards-diamonds`, 2 à 6 joueurs)
+
+Source [M]. Paquet propre : 4 couleurs (♦ ♥ ♠ ♣) de 1 à 15, 60 cartes.
+
+### Matériel et mise en place [M]
+
+- Chaque joueur a un **coffre** (secret) et une **vitrine** (visible de
+  tous), qui commence avec 3 diamants. ❓ La réserve (110 petits et 25
+  gros, 235 points) est traitée comme illimitée ; l'échange de cinq 1 contre
+  un 5 ne change rien aux points et n'est pas modélisé.
+- Manches : 4 à 2 joueurs, 6 à 3, 4 à 4, 5 à 5, 6 à 6.
+- Chaque manche, on mélange les 60 cartes et on en donne 10 à chacun ; le
+  reste n'est pas utilisé ni regardé. Le premier donneur est tiré au sort
+  (d'après la graine) ; le donneur tourne ensuite vers la gauche.
+
+### Passe [M]
+
+Le donneur regarde sa main et choisit combien de cartes chacun passe (1, 2
+ou 3). Chacun choisit en secret ses cartes, puis toutes passent à gauche en
+même temps. Personne ne voit qui a déjà choisi.
+
+### Plis [M]
+
+Le joueur à gauche du donneur entame. Il faut fournir la couleur demandée ;
+la plus forte carte de cette couleur gagne. Le gagnant entame le pli
+suivant.
+
+**À 2 joueurs** [M] : chacun joue deux cartes par pli, une à la fois, en
+alternant (entameur, autre, entameur, autre) ; la couleur demandée reste
+celle de la première carte. Une main de 10 cartes fait 5 plis.
+
+### Actions de couleur [M]
+
+- ♦ : un diamant de la réserve à son coffre ;
+- ♥ : un diamant de la réserve à sa vitrine ;
+- ♠ : un diamant de sa vitrine à son coffre (❓ vitrine vide : rien) ;
+- ♣ : un diamant de la vitrine d'un autre joueur à la sienne. Si plusieurs
+  vitrines en ont, on choisit laquelle (une décision) ; s'il n'y en a
+  qu'une, elle est prise d'office ; ❓ si aucune n'en a, rien.
+
+On fait une action, aussitôt :
+
+1. quand on ne peut pas fournir : celle de la couleur qu'on joue ;
+2. quand on remporte un pli : celle de la couleur demandée ;
+3. en fin de manche, dans l'ordre ♦ ♥ ♠ ♣ : celui qui a pris le plus de
+   cartes de la couleur (à égalité, personne ; ❓ personne non plus si
+   aucune carte de la couleur n'a été prise) ;
+4. en fin de manche : chaque joueur sans pli fait deux actions ♦.
+
+### Fin de partie [M]
+
+Score : chaque point du coffre en vaut 2, chaque point de la vitrine 1. À
+égalité, le plus gros coffre ; sinon victoire partagée.
+
+### Options
+
+- `perfect` [M] (« Perfect Diamonds », de 2 à 5 joueurs ; ignorée à 6) :
+  à 5 joueurs les 60 cartes, 12 chacun ; à 4 sans les 14 et 15, 13 chacun ;
+  à 3 sans les 10 à 15, 12 chacun ; à 2 sans les 9 à 15, 16 chacun.
+- `partners` [M] (à 4 ou 6 joueurs ; ignorée sinon) : les partenaires sont
+  assis face à face (sièges 0+2 et 1+3 à 4 ; 0+3, 1+4, 2+5 à 6), passent
+  leurs cartes l'un à l'autre et partagent un coffre et une vitrine. Les
+  majorités de fin de manche comptent les cartes des deux partenaires ;
+  un joueur sans pli fait ses deux actions ♦ même si son partenaire en a
+  fait. ❓ Une action ♣ prend dans la vitrine d'une autre équipe.
+
+### Ce que voit chacun (site)
+
+- Sa main, les cartes qu'il a passées et reçues ; le pli en cours et le
+  dernier ; le nombre de plis et de cartes prises par couleur de chacun
+  (les plis sont posés face cachée [M], mais chaque carte a été vue).
+- Les vitrines de tous ; [M] le coffre de son équipe seulement (tous à la
+  fin). Les coffres ne changent que par des actions publiques ; l'IA, qui
+  les déduirait, les connaît.
+
+### IA
+
+ISMCTS générique. La déterminisation redistribue les mains des autres et
+les cartes non données, sans couleur qu'un joueur a montré ne pas avoir, et
+laisse chez son destinataire ce que l'observateur a passé. Pour la passe,
+la recherche ne considère que quelques choix (les plus basses, les plus
+hautes, la couleur la plus courte, les plus basses hors ♦). Les simulations
+s'arrêtent à la fin de la manche et comparent les scores.

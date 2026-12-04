@@ -1,0 +1,14 @@
+.dm { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.dm-teams { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.dm-teams th, .dm-teams td { padding: 3px 9px; text-align: center; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.dm-teams td:first-child { text-align: left; }
+.dm-teams tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.dm-table { display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 80px; min-width: 260px; padding: 12px 18px; border-radius: 14px; }
+.dm-trick { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.dm-play { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.dm-who { font-size: 0.75em; }
+.dm-hand { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; padding-top: 10px; }
+.dm-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.dm-small { font-size: 0.8em; opacity: 0.8; }
+.dm-log { margin: 0; padding: 6px 12px; list-style: none; font-size: 0.9em; opacity: 0.85; max-width: 620px; }
+.dm-log li:last-child { font-weight: 600; }

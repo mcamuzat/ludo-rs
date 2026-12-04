@@ -147,3 +147,50 @@ fn hodge_podge_conforms() {
     check::<HodgePodge>(&HpConfig::default(), 4, 20, 41);
     check::<HodgePodge>(&HpConfig { ringers: true }, 4, 15, 42);
 }
+
+#[test]
+fn faehrte_conforms_at_every_table_size_and_with_jokers() {
+    use cards::faehrte::{Config as FaehrteConfig, Faehrte};
+    for players in 3..=4u8 {
+        for jokers in [false, true] {
+            check::<Faehrte>(
+                &FaehrteConfig { jokers },
+                players,
+                4,
+                90 + u64::from(players),
+            );
+        }
+    }
+}
+
+#[test]
+fn diamonds_conforms_at_every_table_size() {
+    use cards::diamonds::{Config as DConfig, Diamonds};
+    for players in 2..=6u8 {
+        check::<Diamonds>(&DConfig::default(), players, 4, 130 + u64::from(players));
+    }
+}
+
+#[test]
+fn diamonds_conforms_with_its_variants() {
+    use cards::diamonds::{Config as DConfig, Diamonds};
+    for players in 2..=5u8 {
+        let config = DConfig {
+            perfect: true,
+            partners: false,
+        };
+        check::<Diamonds>(&config, players, 3, 140 + u64::from(players));
+    }
+    for players in [4u8, 6] {
+        let config = DConfig {
+            perfect: false,
+            partners: true,
+        };
+        check::<Diamonds>(&config, players, 3, 150 + u64::from(players));
+    }
+    let config = DConfig {
+        perfect: true,
+        partners: true,
+    };
+    check::<Diamonds>(&config, 4, 3, 160);
+}

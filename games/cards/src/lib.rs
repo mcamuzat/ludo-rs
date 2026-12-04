@@ -1,7 +1,8 @@
 //! Card games, most of them played with a French-suited pack (`deck.rs`);
 //! Hattrick, David & Goliath, Cobras, Crisps!, Gachapon Trick, Inflation! and
 //! American Bookshop have their own, Hodge Podge Dodgeball too (1–13, Ringers,
-//! All-Stars); Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
+//! All-Stars), Auf falscher Fährte too (0–12, jokers),
+//! Diamonds too (1–15); Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
 
 pub mod bookshop;
 pub mod cobras;
@@ -9,6 +10,8 @@ pub mod collusion;
 pub mod crisps;
 pub mod david_goliath;
 pub mod deck;
+pub mod diamonds;
+pub mod faehrte;
 pub mod gachapon;
 pub mod hattrick;
 pub mod hodge_podge;
@@ -22,6 +25,8 @@ pub use cobras::Cobras;
 pub use collusion::Collusion;
 pub use crisps::Crisps;
 pub use david_goliath::DavidGoliath;
+pub use diamonds::Diamonds;
+pub use faehrte::Faehrte;
 pub use gachapon::Gachapon;
 pub use hattrick::Hattrick;
 pub use hodge_podge::HodgePodge;

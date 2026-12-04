@@ -21,6 +21,12 @@ import { ChumBoard } from "./chum/Board";
 import { CHUM_RULES } from "./chum/rules";
 import { HodgePodgeBoard } from "./cards/hodge-podge/Board";
 import { HODGE_PODGE_RULES } from "./cards/hodge-podge/rules";
+import { FaehrteBoard } from "./cards/faehrte/Board";
+import { FAEHRTE_RULES } from "./cards/faehrte/rules";
+import { SisyphusBoard } from "./sisyphus/Board";
+import { SISYPHUS_RULES } from "./sisyphus/rules";
+import { DiamondsBoard } from "./cards/diamonds/Board";
+import { DIAMONDS_RULES } from "./cards/diamonds/rules";
 import { NYSE_RULES } from "./nyse/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { CrispsBoard } from "./cards/crisps/Board";
@@ -229,6 +235,10 @@ export const GAME_UIS: GameUi[] = [
   { id: "silver-screen", family: "modern", Board: SilverScreenBoard, rules: SILVER_SCREEN_RULES },
   { id: "chum", family: "modern", Board: ChumBoard, rules: CHUM_RULES },
   { id: "cards-hodge-podge", family: "modern", Board: HodgePodgeBoard, rules: HODGE_PODGE_RULES },
+  { id: "cards-faehrte", family: "modern", Board: FaehrteBoard, rules: FAEHRTE_RULES },
+  { id: "sisyphus", family: "modern", Board: SisyphusBoard, rules: SISYPHUS_RULES },
+  { id: "cards-diamonds", family: "modern", Board: DiamondsBoard, rules: DIAMONDS_RULES },
+  { id: "sisyphus-solo", family: "modern", solo: "puzzle", Board: SisyphusBoard, rules: SISYPHUS_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];
 

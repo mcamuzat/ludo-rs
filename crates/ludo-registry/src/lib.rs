@@ -67,6 +67,10 @@ static FROUSSE: GameEntry<frousse::Frousse> = GameEntry::new();
 static SILVER_SCREEN: GameEntry<silver_screen::SilverScreen> = GameEntry::new();
 static CHUM: GameEntry<chum::Chum> = GameEntry::new();
 static CARDS_HODGE_PODGE: GameEntry<cards::HodgePodge> = GameEntry::new();
+static CARDS_DIAMONDS: GameEntry<cards::Diamonds> = GameEntry::new();
+static CARDS_FAEHRTE: GameEntry<cards::Faehrte> = GameEntry::new();
+static SISYPHUS: GameEntry<sisyphus::Sisyphus> = GameEntry::new();
+static SISYPHUS_SOLO: GameEntry<sisyphus::SisyphusSolo> = GameEntry::new();
 
 pub static GAMES: &[&dyn AnyGame] = &[
     &YAVALATH,
@@ -133,6 +137,10 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &SILVER_SCREEN,
     &CHUM,
     &CARDS_HODGE_PODGE,
+    &CARDS_FAEHRTE,
+    &SISYPHUS,
+    &SISYPHUS_SOLO,
+    &CARDS_DIAMONDS,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {

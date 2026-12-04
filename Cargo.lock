@@ -393,6 +393,7 @@ dependencies = [
  "serde_json",
  "siberian-dice",
  "silver-screen",
+ "sisyphus",
  "texas-demons",
  "tigre-euphrate",
  "tigre-euphrate-cartes",
@@ -777,6 +778,17 @@ dependencies = [
 
 [[package]]
 name = "silver-screen"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "sisyphus"
 version = "0.1.0"
 dependencies = [
  "ludo-core",
