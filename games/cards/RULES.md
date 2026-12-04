@@ -36,6 +36,10 @@ Sources :
 - **[B]** Taiki Shinzawa, *American Book Shop*, règle anglaise 1.2,
   traduction William Harvey (copie de l'utilisateur
   `AmericanBookShop_English_1.2.pdf`, hors dépôt), consultée le 2026-11-30.
+- **[D]** Daniel Kenel et Taylor Reiner, *Hodge Podge Dodgeball*, règle
+  anglaise (6 pages ; copie de l'utilisateur `Hodge_Podge_Dodgeball_(1).pdf`,
+  hors dépôt), consultée le 2026-12-04. Le jeu n'est jamais sorti ; le site
+  ne reprend que la mécanique et le titre, sans le thème ni les illustrations.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -564,3 +568,95 @@ Pas de spec séparée : la règle [B] tient sur deux pages.
   compris). À égalité, le joueur à égalité le plus proche du donneur dans
   le sens horaire (❓ le donneur de la manche compte en premier).
 - [B] Autant de manches que de joueurs ; le plus de points gagne.
+
+## Hodge Podge Dodgeball (`cards-hodge-podge`, 4 joueurs)
+
+Jeu d'équipe à plis où l'on évite de gagner, sans fournir [D]. Les
+partenaires sont face à face : sièges 0 et 2 contre 1 et 3. Option
+`ringers` : la variante Ringer.
+
+### Matériel et donne [D]
+
+52 cartes de 1 à 13 en quatre couleurs, distribuées toutes (13 chacun).
+Deux All-Stars (jokers), un sur le **banc** de chaque équipe. Variante
+Ringer : quatre cartes 0/14 de plus (une par couleur), 14 cartes chacun.
+
+Mise en place de chaque manche : chacun pose une carte de sa main sur le
+banc de son équipe, face visible, **en même temps** (le site cache les
+choix jusqu'à ce que tous aient choisi) ; puis les partenaires se passent
+une carte, en même temps aussi. Les bancs sont visibles de tous.
+
+❓ Le livret fait commencer « le dernier à avoir lancé quelque chose » : le
+site fait commencer le siège 0. Les manches suivantes commencent par le
+joueur qui a terminé la précédente [D].
+
+### Le pli [D]
+
+Le meneur joue une carte quelconque. Chacun ensuite, dans le sens
+horaire, joue une carte d'une couleur **qui n'est pas encore dans le pli**
+(interdit de fournir). Une All-Star prend la couleur et la valeur
+(❓ de 1 à 13, même avec les Ringers) déclarées en la jouant, couleur
+libre elle aussi ; une Ringer vaut 0 ou 14, au choix en la jouant. Les
+cartes jouées quittent la manche.
+
+Après quatre cartes, la plus haute valeur décide :
+
+- **Touché** : un seul joueur l'a jouée. Il envoie au banc, face visible,
+  la plus petite carte d'une couleur de son choix (jamais une All-Star ;
+  ❓ une Ringer y compte pour 0 ; ❓ sans telle carte, il n'envoie rien),
+  puis mène le pli suivant.
+- **Bloqué** : seuls des partenaires l'ont jouée. Personne n'est touché ;
+  l'équipe choisit qui mène. ❓ Le site fait choisir le premier des deux à
+  l'avoir jouée (celui qui allait être touché).
+- **Attrapé** : des joueurs des deux équipes l'ont jouée. Le dernier à
+  l'avoir jouée (P1) attrape le dernier de l'autre équipe à l'avoir jouée
+  (P2). P2 envoie une plus petite carte au banc comme s'il était touché ;
+  l'équipe de P1 peut reprendre une carte de son banc (All-Star comprise)
+  dans la main de l'un ou l'autre partenaire. ❓ C'est P1 qui choisit, et
+  il peut ne rien reprendre (« gets to »). P2 mène le pli suivant. Le
+  premier exemple du livret donne la reprise à un partenaire de P2 :
+  coquille, le second exemple suit la règle.
+
+### Fin de manche et de partie [D]
+
+Dès qu'un joueur ne peut pas jouer quand vient son tour (plus de carte, ou
+seulement des couleurs déjà dans le pli), son équipe perd la manche ;
+l'autre gagne un point de match. La carte de point de match : sans
+propriétaire, elle va au gagnant (1 point) ; s'il l'a déjà, il gagne la
+partie ; si c'est l'autre équipe qui l'a, elle passe en **mort subite** :
+❓ le gagnant de la manche suivante gagne la partie. Une partie dure donc
+deux ou trois manches.
+
+### Temps mort [D]
+
+Chaque équipe a un temps mort par manche. ❓ Le site ne le propose qu'au
+joueur qui va mener un pli, pour son équipe (le livret : « n'importe qui,
+avant un pli »).
+
+Pendant un temps mort, les quatre joueurs décident **en même temps**
+d'échanger ou non : qui échange pose une carte quelconque de sa main face
+cachée sur le banc de son équipe. ❓ La discussion du livret devient des
+choix dans l'ordre, en partant de celui qui a appelé le temps mort : chacun
+de ceux qui ont posé une carte prend une carte face visible de son banc
+(jamais une carte face cachée) ; ❓ si le banc n'a plus de carte face
+visible, il reprend la sienne. Les cartes face cachée sont ensuite
+retournées sur les bancs.
+
+### Ce que voit chacun (site)
+
+Sa main, le nombre de cartes des autres, les bancs, le pli, qui a déjà
+choisi dans une étape simultanée et qui a une carte face cachée. La carte
+reçue de son partenaire est rappelée.
+
+### Non repris
+
+La variante à 2 joueurs (partenaires fictifs) n'est pas implémentée.
+
+### IA
+
+ISMCTS générique. La déterminisation redistribue les mains des autres et
+leurs choix cachés (les All-Stars, qui ne bougent qu'à découvert, restent
+en place ; ce qu'on a passé à son partenaire est oublié). La recherche ne
+considère une All-Star qu'en 1, en 13 ou à une valeur déjà dans le pli ;
+les simulations jouent bas, sauf en dernier où elles visent l'attrape, et
+s'arrêtent à la fin de la manche (évaluée d'après le point de match).

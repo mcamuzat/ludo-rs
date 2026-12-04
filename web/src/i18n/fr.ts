@@ -41,6 +41,7 @@ export const fr = {
     "tigre-euphrate.reinforcements": "Renforts dans les conflits",
     "tigre-euphrate.reinforcements.English": "Seulement utiles (variante anglaise)",
     "tigre-euphrate.reinforcements.Free": "Libres (règle de base)",
+    "cards-hodge-podge.ringers": "Variante Ringer (cartes 0/14)",
     "cards-cobras.dummy": "Pile du fictif (à 2 joueurs)",
     "cards-cobras.dummy.Hidden": "Cachée (haute surprise)",
     "cards-cobras.dummy.Shown": "Retournée (haute stratégie)",

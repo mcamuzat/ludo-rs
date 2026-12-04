@@ -45,6 +45,7 @@ export const en: Dict = {
     "tigre-euphrate.reinforcements": "Reinforcements in conflicts",
     "tigre-euphrate.reinforcements.English": "Only useful ones (English variant)",
     "tigre-euphrate.reinforcements.Free": "Free (base rule)",
+    "cards-hodge-podge.ringers": "Ringer variant (0/14 cards)",
     "cards-cobras.dummy": "Dummy's pile (2 players)",
     "cards-cobras.dummy.Hidden": "Face down (high surprise)",
     "cards-cobras.dummy.Shown": "Face up (high strategy)",

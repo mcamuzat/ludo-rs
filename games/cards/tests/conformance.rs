@@ -140,3 +140,10 @@ fn american_bookshop_conforms_at_every_table_size() {
         );
     }
 }
+
+#[test]
+fn hodge_podge_conforms() {
+    use cards::hodge_podge::{Config as HpConfig, HodgePodge};
+    check::<HodgePodge>(&HpConfig::default(), 4, 20, 41);
+    check::<HodgePodge>(&HpConfig { ringers: true }, 4, 15, 42);
+}

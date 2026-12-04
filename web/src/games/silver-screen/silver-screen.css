@@ -1,0 +1,28 @@
+.ss { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.ss-zone { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 14px; max-width: 100%; }
+.ss-zone h4 { margin: 0; font-size: 0.95em; }
+.ss-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: stretch; }
+.ss-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.ss-actions input { width: 4.5em; }
+.ss-small { font-size: 0.8em; opacity: 0.8; }
+.ss-card { display: inline-flex; flex-direction: column; align-items: center; gap: 1px; width: 82px; min-height: 64px; padding: 4px 3px; border-radius: 7px; border: 2px solid #1d1d1d; background: #e6e2da; color: #1d1d1d; font: inherit; font-size: 0.72em; text-align: center; }
+.ss-card.red { background: #e9a7a0; }
+.ss-card.blue { background: #a9c3e8; }
+.ss-card.green { background: #b4d8a6; }
+.ss-card.chosen { outline: 3px solid var(--brass); outline-offset: 2px; }
+button.ss-card { cursor: pointer; }
+.ss-value { font-weight: 700; font-size: 1.5em; line-height: 1; }
+.ss-kind { text-transform: uppercase; font-size: 0.8em; letter-spacing: 0.03em; }
+.ss-name { font-size: 0.9em; line-height: 1.1; }
+.ss-seats { border-collapse: collapse; }
+.ss-seats th, .ss-seats td { padding: 4px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.ss-seats tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.ss-award { font-size: 0.8em; font-weight: 400; }
+.ss-movie { border-left: 4px solid #999; padding-left: 5px; margin-bottom: 3px; font-size: 0.9em; }
+.ss-movie.red { border-color: #c0392b; }
+.ss-movie.blue { border-color: #2e64b0; }
+.ss-movie.green { border-color: #3b8a2e; }
+.ss-log { margin: 0; padding: 6px 12px; list-style: none; font-size: 0.9em; opacity: 0.85; max-width: 620px; }
+.ss-log li:last-child { font-weight: 600; }
+.ss-titles ul { columns: 2; font-size: 0.85em; padding-left: 1.2em; }
+.ss-titles li.taken { text-decoration: line-through; opacity: 0.5; }

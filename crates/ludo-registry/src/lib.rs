@@ -63,6 +63,10 @@ static NYSE: GameEntry<nyse::Nyse> = GameEntry::new();
 static MADCAP: GameEntry<madcap::Madcap> = GameEntry::new();
 static DUCKS_IN_A_BUCKET: GameEntry<ducks_in_a_bucket::DucksInABucket> = GameEntry::new();
 static MY_CABBAGES: GameEntry<my_cabbages::MyCabbages> = GameEntry::new();
+static FROUSSE: GameEntry<frousse::Frousse> = GameEntry::new();
+static SILVER_SCREEN: GameEntry<silver_screen::SilverScreen> = GameEntry::new();
+static CHUM: GameEntry<chum::Chum> = GameEntry::new();
+static CARDS_HODGE_PODGE: GameEntry<cards::HodgePodge> = GameEntry::new();
 
 pub static GAMES: &[&dyn AnyGame] = &[
     &YAVALATH,
@@ -125,6 +129,10 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &MADCAP,
     &DUCKS_IN_A_BUCKET,
     &MY_CABBAGES,
+    &FROUSSE,
+    &SILVER_SCREEN,
+    &CHUM,
+    &CARDS_HODGE_PODGE,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {

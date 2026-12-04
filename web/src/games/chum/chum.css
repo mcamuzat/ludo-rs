@@ -1,0 +1,14 @@
+.ch { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.ch-seats { border-collapse: collapse; }
+.ch-seats th, .ch-seats td { padding: 4px 9px; text-align: left; vertical-align: middle; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.ch-seats tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.ch-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+.ch-fish { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 40px; height: 44px; border-radius: 8px; border: 2px solid #10141c; background: #d9eef6; color: #10141c; padding: 0 4px; font: inherit; }
+.ch-fish b { font-size: 1.15em; line-height: 1; }
+.ch-fish small { font-size: 0.65em; opacity: 0.8; }
+.ch-fish.bucket { background: #fff2c7; }
+.ch-fish.chosen { outline: 3px solid var(--brass); outline-offset: 2px; }
+button.ch-fish:not(:disabled) { cursor: pointer; }
+button.ch-fish:not(:disabled):hover { outline: 3px solid var(--brass); outline-offset: 2px; }
+.ch-catch { display: flex; gap: 10px; align-items: center; padding: 10px 16px; border-radius: 12px; }
+.ch-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }

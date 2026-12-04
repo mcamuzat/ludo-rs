@@ -1,0 +1,15 @@
+.hp { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hp-benches { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+.hp-bench h4 { margin: 0 0 4px; font-size: 0.9em; }
+.hp-row { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; min-height: 40px; }
+.hp-table { display: grid; grid-template-columns: repeat(4, auto); gap: 18px; padding: 14px 18px; border-radius: 14px; }
+.hp-seat { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.hp-seat.active .hp-name { font-weight: 700; box-shadow: inset 0 -2px 0 var(--brass); }
+.hp-played { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.hp-as { font-size: 0.8em; }
+.hp-empty { border-style: dashed; background: transparent; box-shadow: none; opacity: 0.4; }
+.hp-back { background: repeating-linear-gradient(45deg, #5a6b8c 0 4px, #44526e 4px 8px); }
+.hp-hand { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; }
+.hp-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.hp-log { margin: 0; padding: 6px 12px; list-style: none; font-size: 0.9em; opacity: 0.85; max-width: 640px; }
+.hp-log li:last-child { font-weight: 600; }

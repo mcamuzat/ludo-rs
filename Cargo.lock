@@ -101,6 +101,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "chum"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "console_error_panic_hook"
 version = "0.1.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -215,6 +226,17 @@ dependencies = [
 
 [[package]]
 name = "five-by-fifteen"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "frousse"
 version = "0.1.0"
 dependencies = [
  "ludo-core",
@@ -351,11 +373,13 @@ dependencies = [
  "black-pot",
  "black-vienna",
  "cards",
+ "chum",
  "corporation",
  "cryptide",
  "ducks-in-a-bucket",
  "enemy-chocolatier",
  "five-by-fifteen",
+ "frousse",
  "kurote",
  "ludo-core",
  "madcap",
@@ -368,6 +392,7 @@ dependencies = [
  "riichi",
  "serde_json",
  "siberian-dice",
+ "silver-screen",
  "texas-demons",
  "tigre-euphrate",
  "tigre-euphrate-cartes",
@@ -741,6 +766,17 @@ dependencies = [
 
 [[package]]
 name = "siberian-dice"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "silver-screen"
 version = "0.1.0"
 dependencies = [
  "ludo-core",

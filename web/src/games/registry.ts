@@ -13,6 +13,14 @@ import { DucksInABucketBoard } from "./ducks-in-a-bucket/Board";
 import { DUCKS_RULES } from "./ducks-in-a-bucket/rules";
 import { MyCabbagesBoard } from "./my-cabbages/Board";
 import { MY_CABBAGES_RULES } from "./my-cabbages/rules";
+import { FrousseBoard } from "./frousse/Board";
+import { FROUSSE_RULES } from "./frousse/rules";
+import { SilverScreenBoard } from "./silver-screen/Board";
+import { SILVER_SCREEN_RULES } from "./silver-screen/rules";
+import { ChumBoard } from "./chum/Board";
+import { CHUM_RULES } from "./chum/rules";
+import { HodgePodgeBoard } from "./cards/hodge-podge/Board";
+import { HODGE_PODGE_RULES } from "./cards/hodge-podge/rules";
 import { NYSE_RULES } from "./nyse/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { CrispsBoard } from "./cards/crisps/Board";
@@ -217,6 +225,10 @@ export const GAME_UIS: GameUi[] = [
   { id: "texas-demons", family: "modern", Board: TexasDemonsBoard, rules: TEXAS_DEMONS_RULES },
   { id: "ducks-in-a-bucket", family: "modern", Board: DucksInABucketBoard, rules: DUCKS_RULES },
   { id: "my-cabbages", family: "modern", Board: MyCabbagesBoard, rules: MY_CABBAGES_RULES },
+  { id: "frousse", family: "modern", Board: FrousseBoard, rules: FROUSSE_RULES },
+  { id: "silver-screen", family: "modern", Board: SilverScreenBoard, rules: SILVER_SCREEN_RULES },
+  { id: "chum", family: "modern", Board: ChumBoard, rules: CHUM_RULES },
+  { id: "cards-hodge-podge", family: "modern", Board: HodgePodgeBoard, rules: HODGE_PODGE_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];
 
