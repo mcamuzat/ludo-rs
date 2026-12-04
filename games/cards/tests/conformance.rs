@@ -194,3 +194,11 @@ fn diamonds_conforms_with_its_variants() {
     };
     check::<Diamonds>(&config, 4, 3, 160);
 }
+
+#[test]
+fn parade_conforms_at_every_table_size() {
+    use cards::parade::{Config as PConfig, Parade};
+    for players in 2..=6u8 {
+        check::<Parade>(&PConfig::default(), players, 6, 170 + u64::from(players));
+    }
+}

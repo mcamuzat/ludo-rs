@@ -2,7 +2,7 @@
 //! Hattrick, David & Goliath, Cobras, Crisps!, Gachapon Trick, Inflation! and
 //! American Bookshop have their own, Hodge Podge Dodgeball too (1–13, Ringers,
 //! All-Stars), Auf falscher Fährte too (0–12, jokers),
-//! Diamonds too (1–15); Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
+//! Diamonds too (1–15), Parade too (six colours of 0–10); Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
 
 pub mod bookshop;
 pub mod cobras;
@@ -18,6 +18,7 @@ pub mod hodge_podge;
 pub mod inflation;
 pub mod lamarckian;
 pub mod nein_nimmt;
+pub mod parade;
 pub mod president;
 
 pub use bookshop::Bookshop;
@@ -33,6 +34,7 @@ pub use hodge_podge::HodgePodge;
 pub use inflation::Inflation;
 pub use lamarckian::Lamarckian;
 pub use nein_nimmt::NeinNimmt;
+pub use parade::Parade;
 pub use president::President;
 
 /// Ranks from scores (0: first); equal scores share a rank.

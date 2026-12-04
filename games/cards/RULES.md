@@ -47,6 +47,8 @@ Sources :
   8 pages ; copie de l'utilisateur `DiamondsPQ.pdf`, hors dépôt), consultée
   le 2026-12-04. Les actions de couleur sont lues sur le tableau de la
   page 3 (icônes).
+- **[R]** Naoki Homma, *Parade*, règle anglaise d'une page (Grimpeur, 2008 ;
+  copie de l'utilisateur, hors dépôt), consultée le 2026-12-04.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -802,3 +804,76 @@ laisse chez son destinataire ce que l'observateur a passé. Pour la passe,
 la recherche ne considère que quelques choix (les plus basses, les plus
 hautes, la couleur la plus courte, les plus basses hors ♦). Les simulations
 s'arrêtent à la fin de la manche et comparent les scores.
+
+## Parade (`cards-parade`, 2 à 6 joueurs)
+
+Source [R] : règle anglaise de *Parade* (Naoki Homma, Grimpeur, 2008), une
+page (copie de l'utilisateur, hors dépôt). Paquet propre : six couleurs
+neutres (rouge, bleu, vert, jaune, violet, gris) de 0 à 10, 66 cartes. Les
+couleurs de la boîte et ses illustrations ne sont pas reprises : le gris et
+le jaune tiennent la place de ses deux dernières couleurs dans les exemples.
+
+### Mise en place [R]
+
+- Le mélange donne 5 cartes à chaque joueur, 6 cartes face visible au
+  cortège (de la tête à la queue), le reste forme la pioche.
+- ❓ [R] laisse le premier joueur à la table : le siège 0 joue en premier. On
+  tourne dans le sens des sièges.
+
+### Un tour [R]
+
+1. Poser une carte de sa main à la **queue** du cortège.
+2. Retirer des cartes. Soit `v` la valeur de la carte posée et `n` le nombre
+   de cartes du cortège sans elle. Si `n ≤ v`, rien. Sinon on numérote les
+   cartes depuis la queue (1 pour la plus proche de la carte posée) ; celles
+   de numéro > `v` sont « en mode retrait » (toutes avec un 0). Le joueur
+   prend **obligatoirement**, parmi elles, celles de la couleur de la carte
+   posée et celles de valeur ≤ `v`. Il n'y a aucun choix. Le cortège se
+   resserre.
+3. Piocher pour revenir à 5 cartes.
+
+Les cartes prises sont posées devant le joueur, par couleur, visibles de tous.
+
+### Dernier tour [R]
+
+- Il est déclenché quand un joueur a pris des cartes des 6 couleurs, ou quand
+  la pioche est épuisée (après la pioche qui la vide).
+- 6e couleur : le joueur finit son tour (il pioche), puis chacun, lui compris,
+  joue encore un tour sans piocher. Pioche épuisée : chacun joue encore un
+  tour sans piocher, à partir du suivant ; celui qui l'a vidée joue en dernier.
+- Une 6e couleur prise pendant le dernier tour est sans effet.
+- ❓ Chacun finit avec 4 cartes. Si la pioche s'est vidée avant que quelqu'un
+  ait pu se compléter, il en a moins (3 au plus bas) : il défausse 2 cartes
+  quand même (ou toutes s'il en a 2 ou moins), le reste rejoint ses cartes.
+
+### Fin et décompte [R]
+
+- Chacun choisit 2 de ses cartes à défausser ; les autres rejoignent ses cartes
+  prises. Le choix est simultané et secret : les autres ne voient que le
+  nombre de cartes et qui a déjà choisi, les cartes défaussées se révèlent à
+  la fin de la partie. Seules les cartes prises comptent.
+- Points négatifs, couleur par couleur : qui a le plus de cartes de la
+  couleur (à égalité, tous ceux-là) perd 1 point par carte ; les autres
+  perdent la somme des valeurs de leurs cartes de cette couleur. Qui n'en a
+  pas ne perd rien.
+- **À 2 joueurs** [R] : la majorité n'existe qu'avec au moins 2 cartes de plus
+  que l'autre ; sinon chacun perd la somme de ses valeurs.
+- Le moins de points perdus gagne. ❓ [R] ne dit rien d'une égalité : le
+  joueur avec le moins de cartes prises passe devant, puis le rang est partagé.
+- Les trois décomptes et l'exemple de retrait de [R] sont des tests
+  (`tests/parade_rules.rs`).
+
+### Ce que voit chacun (site)
+
+- Sa main, le cortège, la taille de la pioche (pas son ordre), les cartes
+  prises de tous, le nombre de couleurs prises, le score provisoire de chacun
+  et qui mène chaque couleur ; pour chaque carte de sa main, ce qu'elle lui
+  ferait prendre (calculé par le moteur). La main des autres est cachée.
+
+### IA
+
+ISMCTS générique, avec une politique de simulation qui pose la carte qui
+prend le moins (une couleur déjà menée coûte peu) et choisit les 2
+défausses qui laissent la plus petite perte. À la défausse, la recherche ne
+considère que ce choix. La déterminisation redistribue les mains des autres
+et la pioche, et fait défausser au hasard ceux qui avaient déjà choisi.

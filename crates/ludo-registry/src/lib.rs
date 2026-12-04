@@ -68,6 +68,7 @@ static SILVER_SCREEN: GameEntry<silver_screen::SilverScreen> = GameEntry::new();
 static CHUM: GameEntry<chum::Chum> = GameEntry::new();
 static CARDS_HODGE_PODGE: GameEntry<cards::HodgePodge> = GameEntry::new();
 static CARDS_DIAMONDS: GameEntry<cards::Diamonds> = GameEntry::new();
+static CARDS_PARADE: GameEntry<cards::Parade> = GameEntry::new();
 static CARDS_FAEHRTE: GameEntry<cards::Faehrte> = GameEntry::new();
 static SISYPHUS: GameEntry<sisyphus::Sisyphus> = GameEntry::new();
 static SISYPHUS_SOLO: GameEntry<sisyphus::SisyphusSolo> = GameEntry::new();
@@ -141,6 +142,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &SISYPHUS,
     &SISYPHUS_SOLO,
     &CARDS_DIAMONDS,
+    &CARDS_PARADE,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
@@ -256,6 +258,14 @@ mod tests {
         assert_eq!(
             find("cards-american-bookshop").unwrap().player_counts(),
             vec![3, 4, 5]
+        );
+    }
+
+    #[test]
+    fn parade_is_for_two_to_six() {
+        assert_eq!(
+            find("cards-parade").unwrap().player_counts(),
+            vec![2, 3, 4, 5, 6]
         );
     }
 
