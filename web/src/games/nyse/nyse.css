@@ -1,0 +1,31 @@
+/* NYSE: four coloured stock chips, gray valuation chips on a rising track. */
+.nyse { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.nyse-market { display: flex; flex-direction: column; align-items: center; gap: 8px; border-radius: 18px; padding: 12px; }
+.nyse-track { width: min(100%, 560px); height: auto; }
+.nyse-gray { fill: #b9bcc0; stroke: #fff; stroke-width: 1.5; }
+.nyse-gray-value { fill: #2b2f33; font: 800 15px var(--f-display); text-anchor: middle; dominant-baseline: middle; }
+.nyse-spot { fill: var(--table-muted); font: 600 10px var(--f-display); text-anchor: middle; }
+.nyse-marker { stroke: #fff; stroke-width: 2; }
+.nyse-Blue { fill: #2563eb; background: #2563eb; }
+.nyse-Black { fill: #1f2421; background: #1f2421; }
+.nyse-Red { fill: #d4302b; background: #d4302b; }
+.nyse-Green { fill: #2f9e44; background: #2f9e44; }
+.nyse-piles { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.nyse-pile { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.nyse-pile button { min-width: 84px; }
+.nyse-chip { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff; color: #fff; font: 800 0.7rem/1 var(--f-display); padding: 0; box-shadow: 0 1px 2px rgb(0 0 0 / 30%); letter-spacing: -1px; }
+.nyse-chip.big { width: 44px; height: 44px; font-size: 1rem; letter-spacing: 0; }
+.nyse-chip.hidden { opacity: 0.85; }
+.nyse-chip.playable { cursor: pointer; outline: 2px solid var(--brass); outline-offset: 1px; transition: transform 0.12s; }
+.nyse-chip.playable:hover { transform: translateY(-3px); }
+.nyse-chip.selected, .nyse-chip.selected:hover { transform: translateY(-5px); box-shadow: 0 0 0 3px var(--brass); }
+.nyse-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; }
+.nyse-row { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.nyse-seats { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.nyse-seat { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: var(--r); padding: 6px 8px; box-shadow: var(--shadow); }
+.nyse-seat.active { border-color: var(--brass); box-shadow: 0 0 0 3px color-mix(in srgb, var(--brass) 40%, transparent); }
+.nyse-seat.me h3 span:first-child { text-decoration: underline; }
+.nyse-seat h3 { margin: 0 0 6px; font-size: 0.95rem; display: flex; justify-content: space-between; gap: 8px; }
+.nyse-hand { display: flex; flex-wrap: wrap; gap: 4px; min-height: 34px; align-items: center; }
+.nyse-log { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; }
+.nyse-ranks { margin: 0 auto; font-weight: 600; }

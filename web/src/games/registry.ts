@@ -6,6 +6,8 @@ import { CobrasBoard } from "./cards/cobras/Board";
 import { NeinNimmtBoard } from "./cards/nein-nimmt/Board";
 import { TexasDemonsBoard } from "./texas-demons/Board";
 import { TEXAS_DEMONS_RULES } from "./texas-demons/rules";
+import { NyseBoard } from "./nyse/Board";
+import { NYSE_RULES } from "./nyse/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { CrispsBoard } from "./cards/crisps/Board";
 import { CRISPS_RULES } from "./cards/crisps/rules";
@@ -192,6 +194,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "cards-collusion", family: "cards", Board: CollusionBoard, rules: COLLUSION_RULES },
   { id: "pennywise", family: "coins", Board: PennywiseBoard, rules: PENNYWISE_RULES },
   { id: "monad", family: "trade", Board: MonadBoard, rules: MONAD_RULES },
+  { id: "nyse", family: "trade", Board: NyseBoard, rules: NYSE_RULES },
   { id: "volltreffer", family: "modern", Board: VolltrefferBoard, rules: VOLLTREFFER_RULES },
   { id: "black-vienna", family: "modern", Board: BlackViennaBoard, rules: BLACK_VIENNA_RULES },
   { id: "cryptide", family: "modern", Board: CryptideBoard, rules: CRYPTIDE_RULES },

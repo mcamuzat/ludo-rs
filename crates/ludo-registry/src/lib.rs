@@ -59,6 +59,7 @@ static KUROTE: GameEntry<kurote::Kurote> = GameEntry::new();
 static FIVE_BY_FIFTEEN: GameEntry<five_by_fifteen::FiveByFifteen> = GameEntry::new();
 static WU_HSING: GameEntry<wu_hsing::WuHsing> = GameEntry::new();
 static TEXAS_DEMONS: GameEntry<texas_demons::TexasDemons> = GameEntry::new();
+static NYSE: GameEntry<nyse::Nyse> = GameEntry::new();
 
 pub static GAMES: &[&dyn AnyGame] = &[
     &YAVALATH,
@@ -117,6 +118,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &FIVE_BY_FIFTEEN,
     &WU_HSING,
     &TEXAS_DEMONS,
+    &NYSE,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
@@ -183,6 +185,14 @@ mod tests {
         assert_eq!(
             find("tigre-euphrate-cartes").unwrap().player_counts(),
             vec![2, 3, 4]
+        );
+    }
+
+    #[test]
+    fn nyse_is_for_two_to_ten() {
+        assert_eq!(
+            find("nyse").unwrap().player_counts(),
+            (2..=10).collect::<Vec<u8>>()
         );
     }
 

@@ -348,6 +348,7 @@ dependencies = [
  "ludo-core",
  "manoever",
  "monad",
+ "nyse",
  "pairs",
  "pennywise",
  "riichi",
@@ -457,6 +458,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
 dependencies = [
  "autocfg",
+]
+
+[[package]]
+name = "nyse"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
