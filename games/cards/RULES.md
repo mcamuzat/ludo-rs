@@ -53,6 +53,10 @@ Sources :
   2010, 3 pages ; copie de l'utilisateur `Bargain_Hunter_Rules.pdf`, hors
   dépôt), consultée le 2026-12-04.
 
+- **[R]** Klaus Palesch, *Plotters Inc.*, règle anglaise (Gameology, 2021,
+  2 pages ; copie de l'utilisateur `plottersinc_EN_21.pdf`, hors dépôt),
+  consultée le 2026-12-04.
+
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
 
@@ -988,3 +992,77 @@ adversaire de cartes qui ne sont pas son objet) ; grand ménage = l'objet qui
 rapporte le plus (2 × cartes − minimum jeté). `determinize` redistribue les
 mains des autres (sans couleur qu'un joueur a montré ne pas avoir), leur
 rebut, la pioche et la poubelle, tailles gardées.
+
+## Plotters Inc. (`cards-plotters`, 4 à 6 joueurs)
+
+Source [R]. Paquet propre : quatre couleurs (Bleu, Vert, Rouge, Jaune) de
+1 à 21, sans illustration ; aucune option.
+
+### Matériel et donne [R]
+
+- 6 joueurs : les 84 cartes. 5 joueurs : 1–18 en Rouge et Jaune, 1–17 en
+  Bleu et Vert (70 cartes). 4 joueurs : 1–14 dans les quatre couleurs
+  (56 cartes). Chacun reçoit 14 cartes, donc une manche fait 14 plis.
+- Autant de manches que de joueurs ; le donneur passe à gauche à chaque
+  manche, les cartes sont remises en jeu et redonnées.
+- ❓ Premier entameur de la partie : le siège 0 (le donneur de la première
+  manche est le dernier siège). La règle ne dit pas qui entame ensuite : le
+  joueur à gauche du donneur.
+
+### Le pli [R]
+
+- L'entameur joue n'importe quelle carte ; sa couleur est l'**atout** du
+  pli. Les autres jouent dans le sens horaire. On n'est **pas** obligé de
+  fournir l'atout, mais un pli ne contient pas plus de trois couleurs : si
+  trois couleurs sont déjà sur la table, on joue l'une d'elles.
+- Un joueur qui n'a que des cartes de la quatrième couleur ne peut pas
+  jouer : le pli en cours et la manche s'arrêtent aussitôt ; le pli et les
+  mains restantes sont écartés sans compter, et la manche est notée avec les
+  piles de chacun. Le moteur le constate dès que le joueur précédent a joué.
+- **Deux gagnants.** Celui qui a joué le plus fort atout **choisit** la
+  moitié arrondie au-dessus des cartes du pli (2 à 4 joueurs, 3 à 5 ou 6).
+  Celui qui a joué la plus faible carte hors atout reçoit le reste (2 à 4 ou
+  5 joueurs, 3 à 6) ; à valeur égale, la première jouée. Le premier choisit
+  par `Pick { cards }` (l'ensemble exact des cartes prises).
+- Cas spécial : si tout le pli est de la couleur d'atout, le premier
+  gagnant choisit comme d'habitude, l'autre moitié est écartée et c'est lui
+  qui entame. Sinon, le second gagnant entame, avec la carte de son choix.
+
+### Piles et couleurs gardées [R]
+
+- Les gagnants rangent leurs cartes en piles ouvertes par couleur.
+- Dès qu'un joueur a des cartes dans les **quatre** couleurs, il choisit les
+  deux qu'il compte (`Keep { colors }`) : les deux autres piles vont dans sa
+  défausse personnelle (face cachée dans la règle). Ensuite, toute carte reçue
+  dans une autre couleur va directement dans cette défausse.
+- ❓ Si un pli fait atteindre les quatre couleurs aux deux gagnants, le
+  premier choisit d'abord. Le choix n'a lieu qu'après le partage du pli.
+
+### Score [R]
+
+- Manche : produit des tailles de ses deux plus grandes piles ouvertes,
+  divisé (division entière) par le nombre de ses autres cartes (troisième pile
+  ouverte et défausse personnelle). Une seule couleur : 0 ; pas de division
+  s'il ne reste rien à diviser. Les exemples de la règle (A 10, B 6, C 14,
+  D 7, E 15) sont des tests.
+- Le plus haut total après la dernière manche gagne ; ❓ à égalité, la
+  victoire est partagée.
+
+### Ce que voit chacun (site)
+
+- ❓ La règle montre les couleurs collectées « mais pas forcément combien » :
+  le site montre tout. Les piles ouvertes et la défausse personnelle de chacun
+  (chaque carte a été vue en jeu), le pli en cours, les gagnants provisoires
+  et le dernier pli. Seules les mains sont cachées.
+- Le moteur marque les cartes jouables, le score provisoire de la manche de
+  chacun, les totaux et le déroulé des manches (dont la manche arrêtée).
+
+### IA
+
+ISMCTS générique. La déterminisation redistribue les mains des autres
+(tout le reste est public). Politique : la meilleure part du pli (ou, à
+défaut, la suivante) et la meilleure paire de couleurs d'après le score ;
+pour jouer, la carte qui donne le meilleur espoir d'être premier ou second
+gagnant, d'après les couleurs visées. Pour le choix de la part, la recherche
+ne considère que les six meilleures. Les simulations s'arrêtent à la fin de
+la manche et comparent les totaux.

@@ -3,7 +3,8 @@
 //! American Bookshop have their own, Hodge Podge Dodgeball too (1–13, Ringers,
 //! All-Stars), Auf falscher Fährte too (0–12, jokers),
 //! Diamonds too (1–15), Parade too (six colours of 0–10), Bargain Hunter too
-//! (6 colors of 1–9 twice, Offers); Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
+//! (6 colors of 1–9 twice, Offers), Plotters Inc. too (four colours of 1–21);
+//! Nein Nimmt! uses the stripped pack of 36. Rules and their sources: RULES.md.
 
 pub mod bargain_hunter;
 pub mod bookshop;
@@ -21,6 +22,7 @@ pub mod inflation;
 pub mod lamarckian;
 pub mod nein_nimmt;
 pub mod parade;
+pub mod plotters;
 pub mod president;
 
 pub use bargain_hunter::BargainHunter;
@@ -38,6 +40,7 @@ pub use inflation::Inflation;
 pub use lamarckian::Lamarckian;
 pub use nein_nimmt::NeinNimmt;
 pub use parade::Parade;
+pub use plotters::Plotters;
 pub use president::President;
 
 /// Ranks from scores (0: first); equal scores share a rank.

@@ -210,3 +210,11 @@ fn bargain_hunter_conforms_at_every_table_size() {
         check::<BargainHunter>(&BhConfig::default(), players, 4, 170 + u64::from(players));
     }
 }
+
+#[test]
+fn plotters_conforms_at_every_table_size() {
+    use cards::plotters::{Config as PConfig, Plotters};
+    for players in 4..=6u8 {
+        check::<Plotters>(&PConfig::default(), players, 4, 170 + u64::from(players));
+    }
+}

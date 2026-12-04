@@ -70,6 +70,7 @@ static CARDS_HODGE_PODGE: GameEntry<cards::HodgePodge> = GameEntry::new();
 static CARDS_DIAMONDS: GameEntry<cards::Diamonds> = GameEntry::new();
 static CARDS_PARADE: GameEntry<cards::Parade> = GameEntry::new();
 static CARDS_BARGAIN_HUNTER: GameEntry<cards::BargainHunter> = GameEntry::new();
+static CARDS_PLOTTERS: GameEntry<cards::Plotters> = GameEntry::new();
 static CARDS_FAEHRTE: GameEntry<cards::Faehrte> = GameEntry::new();
 static SISYPHUS: GameEntry<sisyphus::Sisyphus> = GameEntry::new();
 static SISYPHUS_SOLO: GameEntry<sisyphus::SisyphusSolo> = GameEntry::new();
@@ -145,6 +146,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &CARDS_DIAMONDS,
     &CARDS_PARADE,
     &CARDS_BARGAIN_HUNTER,
+    &CARDS_PLOTTERS,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
