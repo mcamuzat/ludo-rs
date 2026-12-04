@@ -29,6 +29,8 @@ import { DiamondsBoard } from "./cards/diamonds/Board";
 import { DIAMONDS_RULES } from "./cards/diamonds/rules";
 import { ParadeBoard } from "./cards/parade/Board";
 import { PARADE_RULES } from "./cards/parade/rules";
+import { BargainHunterBoard } from "./cards/bargain-hunter/Board";
+import { BARGAIN_HUNTER_RULES } from "./cards/bargain-hunter/rules";
 import { NYSE_RULES } from "./nyse/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { CrispsBoard } from "./cards/crisps/Board";
@@ -241,6 +243,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "sisyphus", family: "modern", Board: SisyphusBoard, rules: SISYPHUS_RULES },
   { id: "cards-diamonds", family: "modern", Board: DiamondsBoard, rules: DIAMONDS_RULES },
   { id: "cards-parade", family: "modern", Board: ParadeBoard, rules: PARADE_RULES },
+  { id: "cards-bargain-hunter", family: "modern", Board: BargainHunterBoard, rules: BARGAIN_HUNTER_RULES },
   { id: "sisyphus-solo", family: "modern", solo: "puzzle", Board: SisyphusBoard, rules: SISYPHUS_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];

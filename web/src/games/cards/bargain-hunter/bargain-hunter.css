@@ -1,0 +1,30 @@
+.bh { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.bh-players { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.bh-players th, .bh-players td { padding: 3px 9px; text-align: center; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.bh-players td:first-child { text-align: left; }
+.bh-players tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.bh-pile { display: flex; gap: 2px; flex-wrap: wrap; justify-content: center; max-width: 280px; }
+.bh-card { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 44px; height: 60px; padding: 0; border: 2px solid #fff; border-radius: 6px; color: #fff; font: 800 1.2rem/1 var(--f-display); box-shadow: 0 1px 2px rgb(0 0 0 / 30%); }
+.bh-card .bh-name { font: 600 0.55rem/1 sans-serif; letter-spacing: 0.02em; }
+.bh-card.Red { background: #b3261e; }
+.bh-card.Blue { background: #2563a8; }
+.bh-card.Green { background: #2e7d4f; }
+.bh-card.Yellow { background: #d9a400; color: #1f1a17; }
+.bh-card.Violet { background: #7b3fa0; }
+.bh-card.Gray { background: #6b7280; }
+.bh-card.Offer { background: #fff3b0; color: #7a4b00; border-color: #d9a400; font-size: 0.7rem; }
+.bh-card.small { width: 26px; height: 36px; font-size: 0.8rem; border-width: 1px; }
+.bh-card.small .bh-name { display: none; }
+.bh-card.dimmed { opacity: 0.45; }
+.bh-card.playable { cursor: pointer; transition: transform 0.12s; }
+.bh-card.playable:hover { transform: translateY(-4px); }
+.bh-card.selected, .bh-card.selected:hover { transform: translateY(-10px); outline: 2px solid var(--brass); outline-offset: 1px; }
+.bh-table { display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 90px; min-width: 260px; padding: 12px 18px; border-radius: 14px; }
+.bh-trick { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.bh-play { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.bh-who { font-size: 0.75em; }
+.bh-hand { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; padding-top: 10px; }
+.bh-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+.bh-small { font-size: 0.8em; opacity: 0.8; }
+.bh-log { margin: 0; padding: 6px 12px; list-style: none; font-size: 0.9em; opacity: 0.85; max-width: 620px; }
+.bh-log li:last-child { font-weight: 600; }

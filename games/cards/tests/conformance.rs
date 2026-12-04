@@ -202,3 +202,11 @@ fn parade_conforms_at_every_table_size() {
         check::<Parade>(&PConfig::default(), players, 6, 170 + u64::from(players));
     }
 }
+
+#[test]
+fn bargain_hunter_conforms_at_every_table_size() {
+    use cards::bargain_hunter::{BargainHunter, Config as BhConfig};
+    for players in 3..=4u8 {
+        check::<BargainHunter>(&BhConfig::default(), players, 4, 170 + u64::from(players));
+    }
+}

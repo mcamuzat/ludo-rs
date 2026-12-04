@@ -49,6 +49,9 @@ Sources :
   page 3 (icônes).
 - **[R]** Naoki Homma, *Parade*, règle anglaise d'une page (Grimpeur, 2008 ;
   copie de l'utilisateur, hors dépôt), consultée le 2026-12-04.
+- **[R]** Uwe Rosenberg, *Bargain Hunter*, règle anglaise (Valley Games,
+  2010, 3 pages ; copie de l'utilisateur `Bargain_Hunter_Rules.pdf`, hors
+  dépôt), consultée le 2026-12-04.
 
 Un point que les sources ne tranchent pas est marqué ❓ ; ceux du Président
 ont été validés par l'utilisateur le 2026-10-15 (spec 4, §3).
@@ -877,3 +880,111 @@ prend le moins (une couleur déjà menée coûte peu) et choisit les 2
 défausses qui laissent la plus petite perte. À la défausse, la recherche ne
 considère que ce choix. La déterminisation redistribue les mains des autres
 et la pioche, et fait défausser au hasard ceux qui avaient déjà choisi.
+
+## Bargain Hunter (`cards-bargain-hunter`, 3 ou 4 joueurs)
+
+Source [R]. Paquet propre : 6 couleurs (rouge, bleu, vert, jaune, violet,
+gris) de 1 à 9, **chaque carte en deux exemplaires** (108 cartes), plus 2
+« Offres irrésistibles » : 110 cartes. Un **objet** est un numéro : la
+couleur ne compte pas pour les objets, seulement pour les plis. Pas
+d'illustration d'origine.
+
+### Manches et donne [R]
+
+- 6 manches à 3 joueurs, 4 à 4 joueurs. Le donneur tourne vers la gauche
+  (numéro de siège croissant).
+- On mélange les 110 cartes, on donne 8 cartes à chacun ; le reste forme la
+  pioche (réservée aux manches suivantes). Avant de donner une manche
+  suivante, la poubelle est mélangée et glissée **sous** la pioche. S'il n'y
+  a pas assez de cartes pour 8 chacun, on donne autant que possible, le même
+  nombre à tous (❓ si l'on ne peut plus donner une seule carte à chacun, la
+  partie passe directement aux derniers grands ménages).
+- ❓ Le premier donneur est le dernier siège : le siège 0 choisit son
+  aubaine en premier et entame.
+
+### L'aubaine [R]
+
+Seulement avant le premier pli de la première manche : en commençant à
+gauche du donneur, chacun pose face visible une carte-objet de sa main (pas
+une Offre) : c'est sa **pile d'aubaines**, et le numéro de cette carte est
+l'objet qu'il chasse. Plusieurs joueurs peuvent chasser le même objet. La
+première manche n'a donc que 7 plis ; les autres 8 (moins si la donne est
+réduite). Seule la carte du **dessus** de la pile d'aubaines décide de
+l'objet chassé ; les cartes dessous gardent leur valeur.
+
+### La chasse [R]
+
+- Le joueur à gauche du donneur entame avec n'importe quelle carte.
+- On fournit la couleur de la première carte (couleur demandée) si on
+  peut ; une Offre se joue toujours, quelles que soient la couleur demandée
+  et l'atout. ❓ Si une Offre entame, la couleur demandée est celle de la
+  première carte de couleur jouée ensuite ; tant qu'il n'y en a pas, on joue
+  n'importe quoi.
+- Sans la couleur demandée, on joue une autre couleur (ou une Offre) ; **si
+  aucun atout n'est encore déclaré dans ce pli**, on déclare aussitôt si
+  cette couleur est atout. Un seul atout par pli ; la couleur demandée ne
+  peut pas l'être ; une couleur déjà jouée sans être déclarée atout peut
+  l'être par un joueur suivant (toutes ses cartes du pli deviennent atout).
+  Une Offre ne déclare rien. L'atout ne se reporte pas d'un pli à l'autre.
+- Chaque carte existe deux fois : en jouant une carte identique (même
+  couleur, même numéro) à une carte du pli, on déclare aussitôt si elle est
+  plus haute ou plus basse que la première.
+- L'Offre est le plus fort des atouts ; la seconde Offre jouée bat toujours
+  la première. Gagne : la plus haute Offre (la dernière jouée), sinon la plus
+  haute carte d'atout, sinon la plus haute carte de la couleur demandée. Le
+  gagnant entame le pli suivant.
+- ❓ Les déclarations font partie de l'action « jouer une carte » : le moteur
+  exige celle qui est demandée (atout ou non ; plus haute ou plus basse) et
+  refuse toute autre. Elles sont publiques.
+- Le gagnant pose sur sa pile d'aubaines, face visible, les cartes du pli
+  dont le numéro est celui de la carte du dessus de cette pile (+1 point
+  chacune) ; tout le reste, Offres comprises, va face cachée dans son
+  **rebut** (−1 point chacune).
+
+### Le grand ménage [R]
+
+Après le dernier pli de chaque manche, en commençant par le gagnant du
+dernier pli puis dans l'ordre des sièges, chaque joueur peut vider de son
+rebut **toutes** les cartes d'**un seul** objet (ou passer) :
+
+- un minimum de cartes de cet objet va à la poubelle : 3 à 3 joueurs, 2 à
+  4 joueurs. S'il n'en a pas assez, toutes y vont ;
+- les cartes au-delà de ce minimum vont sur sa pile d'aubaines et cet objet
+  devient son aubaine pour la manche suivante. ❓ Si exactement le minimum
+  est jeté, il n'y a rien à ajouter : l'aubaine ne change pas ;
+- on peut jeter un objet de n'importe quelle taille, y compris celui d'une
+  ancienne aubaine ; plusieurs joueurs peuvent jeter le même objet ; les
+  Offres ne vont jamais à la poubelle ; on peut passer.
+
+### Fin de partie [R]
+
+Après la dernière manche, chacun fait **deux** grands ménages (deux objets
+différents). ❓ Deux passages successifs autour de la table, dans le même
+ordre ; un objet vidé n'a plus de carte au rebut, donc « différents » va de
+soi. Score : +1 par carte de la pile d'aubaines, −1 par carte du rebut.
+❓ Les Offres restent au rebut et comptent −1 chacune (elles ne peuvent pas
+être jetées). Égalité : le plus petit rebut gagne ; sinon victoire partagée.
+
+### Ce que voit chacun
+
+Sa main, son rebut en détail, les piles d'aubaines de tous, la taille des
+rebuts, de la pioche et de la poubelle, le pli (avec les déclarations) et le
+dernier pli. ❓ Le rebut des autres est **caché** (seul son nombre de cartes
+est public), comme dans la règle : c'est un jeu de mémoire. Le grand ménage
+d'un joueur est public (l'objet vidé, combien de cartes à la poubelle et aux
+aubaines).
+
+### IA
+
+Sans recherche (`budget` nul, comme Black Vienna) : la politique de chaque
+niveau décide, car le jeu est trop bruité pour qu'une recherche ajoute
+quelque chose à une bonne politique. Difficile joue toujours le meilleur
+coup de la politique, Moyen en tire un au hasard 15 fois sur 100, Facile 45
+fois sur 100. La politique : aubaine = l'objet dont on a le plus
+d'exemplaires ; en pli, chaque carte (avec ses déclarations) est estimée en
+points (gagner un pli vaut 2 × cartes de son objet − cartes du pli ; ne pas
+le gagner : se défausser des hautes cartes et des Offres, nourrir un
+adversaire de cartes qui ne sont pas son objet) ; grand ménage = l'objet qui
+rapporte le plus (2 × cartes − minimum jeté). `determinize` redistribue les
+mains des autres (sans couleur qu'un joueur a montré ne pas avoir), leur
+rebut, la pioche et la poubelle, tailles gardées.

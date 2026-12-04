@@ -69,6 +69,7 @@ static CHUM: GameEntry<chum::Chum> = GameEntry::new();
 static CARDS_HODGE_PODGE: GameEntry<cards::HodgePodge> = GameEntry::new();
 static CARDS_DIAMONDS: GameEntry<cards::Diamonds> = GameEntry::new();
 static CARDS_PARADE: GameEntry<cards::Parade> = GameEntry::new();
+static CARDS_BARGAIN_HUNTER: GameEntry<cards::BargainHunter> = GameEntry::new();
 static CARDS_FAEHRTE: GameEntry<cards::Faehrte> = GameEntry::new();
 static SISYPHUS: GameEntry<sisyphus::Sisyphus> = GameEntry::new();
 static SISYPHUS_SOLO: GameEntry<sisyphus::SisyphusSolo> = GameEntry::new();
@@ -143,6 +144,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &SISYPHUS_SOLO,
     &CARDS_DIAMONDS,
     &CARDS_PARADE,
+    &CARDS_BARGAIN_HUNTER,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
@@ -266,6 +268,14 @@ mod tests {
         assert_eq!(
             find("cards-parade").unwrap().player_counts(),
             vec![2, 3, 4, 5, 6]
+        );
+    }
+
+    #[test]
+    fn bargain_hunter_is_for_three_or_four() {
+        assert_eq!(
+            find("cards-bargain-hunter").unwrap().player_counts(),
+            vec![3, 4]
         );
     }
 
