@@ -33,6 +33,8 @@ export const en: Dict = {
     "nyse.board": "Valuation board",
     "nyse.board.Standard": "1, 2, 3, 4, 5, 2 (rule)",
     "nyse.board.Random": "Shuffled chips (advanced game)",
+    "ducks-in-a-bucket.laps": "Times around the table",
+    "my-cabbages.rounds": "Rounds",
     "black-hole.order": "Tile order",
     "black-hole.order.Ascending": "Ascending (rule)",
     "black-hole.order.Free": "Free (variant 1)",

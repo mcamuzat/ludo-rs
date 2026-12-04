@@ -60,6 +60,9 @@ static FIVE_BY_FIFTEEN: GameEntry<five_by_fifteen::FiveByFifteen> = GameEntry::n
 static WU_HSING: GameEntry<wu_hsing::WuHsing> = GameEntry::new();
 static TEXAS_DEMONS: GameEntry<texas_demons::TexasDemons> = GameEntry::new();
 static NYSE: GameEntry<nyse::Nyse> = GameEntry::new();
+static MADCAP: GameEntry<madcap::Madcap> = GameEntry::new();
+static DUCKS_IN_A_BUCKET: GameEntry<ducks_in_a_bucket::DucksInABucket> = GameEntry::new();
+static MY_CABBAGES: GameEntry<my_cabbages::MyCabbages> = GameEntry::new();
 
 pub static GAMES: &[&dyn AnyGame] = &[
     &YAVALATH,
@@ -119,6 +122,9 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &WU_HSING,
     &TEXAS_DEMONS,
     &NYSE,
+    &MADCAP,
+    &DUCKS_IN_A_BUCKET,
+    &MY_CABBAGES,
 ];
 
 pub fn find(id: &str) -> Result<&'static dyn AnyGame, LudoError> {
@@ -194,6 +200,21 @@ mod tests {
             find("nyse").unwrap().player_counts(),
             (2..=10).collect::<Vec<u8>>()
         );
+    }
+
+    #[test]
+    fn madcap_is_for_two() {
+        assert_eq!(find("madcap").unwrap().player_counts(), vec![2]);
+    }
+
+    #[test]
+    fn dice_games_are_for_two_to_six() {
+        for id in ["ducks-in-a-bucket", "my-cabbages"] {
+            assert_eq!(
+                find(id).unwrap().player_counts(),
+                (2..=6).collect::<Vec<u8>>()
+            );
+        }
     }
 
     #[test]

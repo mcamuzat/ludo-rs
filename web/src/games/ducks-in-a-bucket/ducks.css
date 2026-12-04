@@ -1,0 +1,15 @@
+.dk { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.dk-scores { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.dk-scores th, .dk-scores td { padding: 3px 9px; text-align: center; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.dk-scores tr.active td:first-child { box-shadow: inset 3px 0 0 var(--brass); font-weight: 700; }
+.dk-table { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; justify-content: center; padding: 14px 18px; border-radius: 14px; }
+.dk-zone { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.dk-zone h4 { margin: 0; font-size: 0.9em; }
+.dk-dice { display: flex; gap: 6px; min-height: 42px; align-items: center; }
+.dk-die { width: 40px; height: 40px; border-radius: 8px; border: 2px solid #10141c; background: #fffdf6; color: #10141c; font-weight: 700; font-size: 19px; padding: 0; }
+.dk-die.boss { background: #2f6fc0; color: #fffdf6; }
+.dk-die.duck { background: #f2d35b; }
+.dk-die.chosen { outline: 3px solid var(--brass); outline-offset: 2px; }
+.dk-die:not(:disabled) { cursor: pointer; }
+.dk-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.dk-hand { font-size: 0.9em; opacity: 0.85; }

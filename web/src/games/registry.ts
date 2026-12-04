@@ -7,6 +7,12 @@ import { NeinNimmtBoard } from "./cards/nein-nimmt/Board";
 import { TexasDemonsBoard } from "./texas-demons/Board";
 import { TEXAS_DEMONS_RULES } from "./texas-demons/rules";
 import { NyseBoard } from "./nyse/Board";
+import { MadcapBoard } from "./madcap/Board";
+import { MADCAP_RULES } from "./madcap/rules";
+import { DucksInABucketBoard } from "./ducks-in-a-bucket/Board";
+import { DUCKS_RULES } from "./ducks-in-a-bucket/rules";
+import { MyCabbagesBoard } from "./my-cabbages/Board";
+import { MY_CABBAGES_RULES } from "./my-cabbages/rules";
 import { NYSE_RULES } from "./nyse/rules";
 import { NEIN_NIMMT_RULES } from "./cards/nein-nimmt/rules";
 import { CrispsBoard } from "./cards/crisps/Board";
@@ -158,6 +164,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "black-pot", family: "board", Board: BlackPotBoard, rules: BLACK_POT_RULES },
   { id: "manoever", family: "board", Board: ManoeverBoard, rules: MANOEVER_RULES },
   { id: "siberian-dice", family: "board", Board: SiberianDiceBoard, rules: SIBERIAN_DICE_RULES },
+  { id: "madcap", family: "board", Board: MadcapBoard, rules: MADCAP_RULES },
   { id: "black-hole", family: "board", Board: BlackHoleBoard, rules: BLACK_HOLE_RULES },
   { id: "twixt", family: "board", Board: TwixtBoard, rules: TWIXT_RULES },
   { id: "corporation", family: "board", Board: CorporationBoard, rules: CORPORATION_RULES },
@@ -208,6 +215,8 @@ export const GAME_UIS: GameUi[] = [
   { id: "cards-inflation", family: "modern", Board: InflationBoard, rules: INFLATION_RULES },
   { id: "cards-american-bookshop", family: "modern", Board: BookshopBoard, rules: BOOKSHOP_RULES },
   { id: "texas-demons", family: "modern", Board: TexasDemonsBoard, rules: TEXAS_DEMONS_RULES },
+  { id: "ducks-in-a-bucket", family: "modern", Board: DucksInABucketBoard, rules: DUCKS_RULES },
+  { id: "my-cabbages", family: "modern", Board: MyCabbagesBoard, rules: MY_CABBAGES_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
 ];
 

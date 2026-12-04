@@ -192,6 +192,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ducks-in-a-bucket"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "enemy-chocolatier"
 version = "0.1.0"
 dependencies = [
@@ -342,12 +353,15 @@ dependencies = [
  "cards",
  "corporation",
  "cryptide",
+ "ducks-in-a-bucket",
  "enemy-chocolatier",
  "five-by-fifteen",
  "kurote",
  "ludo-core",
+ "madcap",
  "manoever",
  "monad",
+ "my-cabbages",
  "nyse",
  "pairs",
  "pennywise",
@@ -381,6 +395,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "madcap"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "manoever"
 version = "0.1.0"
 dependencies = [
@@ -409,6 +434,17 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "monad"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "my-cabbages"
 version = "0.1.0"
 dependencies = [
  "ludo-core",

@@ -29,6 +29,8 @@ export const fr = {
     "nyse.board": "Cotation",
     "nyse.board.Standard": "1, 2, 3, 4, 5, 2 (règle)",
     "nyse.board.Random": "Pastilles mélangées (partie avancée)",
+    "ducks-in-a-bucket.laps": "Tours de bouton",
+    "my-cabbages.rounds": "Manches",
     "black-hole.order": "Ordre des tuiles",
     "black-hole.order.Ascending": "Croissant (règle)",
     "black-hole.order.Free": "Libre (variante 1)",
