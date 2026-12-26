@@ -179,6 +179,7 @@ export const en: Dict = {
       modern: "Designer card games",
       coins: "Coin games",
       trade: "Trading games",
+      prototype: "Prototypes",
       automaton: "Against an automaton",
       puzzles: "Puzzles",
     },

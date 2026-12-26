@@ -24,13 +24,14 @@ interface Props {
 }
 
 /** Multiplayer sections, in display order. */
-const SHELVES: { shelf: "board" | "pairs" | "cards" | "modern" | "coins" | "trade"; families: GameFamily[] }[] = [
+const SHELVES: { shelf: "board" | "pairs" | "cards" | "modern" | "coins" | "trade" | "prototype"; families: GameFamily[] }[] = [
   { shelf: "board", families: ["board", "tiles"] },
   { shelf: "pairs", families: ["pairs"] },
   { shelf: "cards", families: ["cards"] },
   { shelf: "modern", families: ["modern"] },
   { shelf: "coins", families: ["coins"] },
   { shelf: "trade", families: ["trade"] },
+  { shelf: "prototype", families: ["prototype"] },
 ];
 
 const LANGS: Lang[] = ["fr", "en"];

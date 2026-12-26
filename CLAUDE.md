@@ -76,6 +76,7 @@ ludo-rs : plateforme de jeux traditionnels. Moteur Rust (`crates/ludo-core`, `ga
 - `cargo run --release -p ludo-cli -- arena cards-plotters 200 hard easy 4` : Difficile doit marquer ≥ 0.55 contre Facile (0.922 mesuré à 4 joueurs ; 0.942 à 5 sur 60 parties ; 0.910 à 6 sur 100 parties ; ~9 min pour 200 parties à 4 sur 12 cœurs partagés). 4 à 6 joueurs (`check_config`), sans option ; seules les mains sont cachées. Pas de recherche élaborée : `search_actions` ne garde que les 6 meilleures parts du pli, la politique de simulation joue la meilleure part, la meilleure paire de couleurs et la carte qui promet le plus ; `evaluate` coupe à la fin de la manche.
 - `cargo test -p renards-menteurs --release` : Renards menteurs, casse-tête solo (pas d'IA à mesurer). Les grilles sont tirées puis gardées si `Puzzle::suppositions` les résout sans deviner ; `tests/rules.rs` vérifie l'unicité par une recherche indépendante.
 - `cargo test -p tatamidoku --release` : Tatamidoku, casse-tête solo (pas d'IA à mesurer). La génération est bornée en étapes, jamais en temps : une graine doit donner la même grille en wasm32 et en natif.
+- `cargo run --release -p ludo-cli -- arena trois 200 hard easy` : Difficile doit marquer ≥ 0.55 contre Facile (0.840 mesuré ; Moyen contre Facile 0.800, Difficile contre Moyen 0.595 ; ~4 s pour 200 parties). Prototype maison, 2 joueurs. Pas d'ISMCTS : `policy_action` résout le duel exactement contre chaque deck adverse possible, puis tire la carte au sort selon le mélange trouvé.
 - `cargo test -p five-by-fifteen --release` : 5×15, jeu solo (pas d'IA à mesurer).
 - `cargo run --release -p ludo-cli -- play yavalath 2 medium` : partie en terminal.
 - Web : `./scripts/build-wasm.sh` (ou `dev`), puis `cd web && pnpm dev` / `pnpm test` / `pnpm build`.
@@ -109,7 +110,7 @@ Comme « Ajouter un jeu », mais sans nouvelle crate :
 1. `games/pairs/src/<jeu>/` : `mod.rs` (règles, `Game`), `view.rs`, `determinize.rs`, `heuristics.rs`, `testing.rs` ; `pub mod <jeu>;` et la réexportation dans `games/pairs/src/lib.rs`. Le matériel vient de `deck.rs` (`Rank`, `Supply`, `pair_in`…) : l'étendre là plutôt que de le recopier.
 2. Une section dans `games/pairs/RULES.md` ; `tests/<jeu>_rules.rs` ; un cas dans `tests/conformance.rs` pour chaque nombre de joueurs.
 3. `crates/ludo-registry/src/lib.rs` : un `static` et une entrée dans `GAMES`.
-4. `web/src/games/pairs/<jeu>/types.ts` + `Board.tsx` (cartes et table : `../cards.tsx`), un test dans `__tests__/`, une entrée dans `web/src/games/registry.ts` avec son rappel de règles (`web/src/games/pairs/rules.ts`, à garder d'accord avec `RULES.md`). L'accueil trie les jeux par nom ; `hidden: true` retire un jeu de l'accueil (Riichi, pour l'instant).
+4. `web/src/games/pairs/<jeu>/types.ts` + `Board.tsx` (cartes et table : `../cards.tsx`), un test dans `__tests__/`, une entrée dans `web/src/games/registry.ts` avec son rappel de règles (`web/src/games/pairs/rules.ts`, à garder d'accord avec `RULES.md`). L'accueil trie les jeux par nom ; `hidden: true` retire un jeu de l'accueil (Riichi, pour l'instant). `family: "prototype"` range un jeu en cours de conception dans l'étagère « Prototypes » (Trois).
 5. `ludo-cli arena pairs-<jeu> 400 hard easy`, et la ligne correspondante dans « Commandes ».
 
 ## Ajouter un jeu de cartes classique

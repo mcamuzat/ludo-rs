@@ -75,6 +75,17 @@ export function Emblem({ family, name }: { family: GameFamily; name: string }) {
       </svg>
     );
   }
+  if (family === "prototype") {
+    return (
+      <svg viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="10" style={{ fill: "var(--accent-soft)" }} />
+        <rect x="12" y="7" width="20" height="30" rx="3" style={{ fill: "var(--face)", stroke: "var(--accent)" }} strokeWidth="1.5" strokeDasharray="3 2.5" />
+        <text x="22" y="27" fontWeight="800" fontSize="13" style={{ fill: "var(--accent)", fontFamily: "var(--f-display)" }} textAnchor="middle">
+          {initial}
+        </text>
+      </svg>
+    );
+  }
   if (family === "cards") {
     return (
       <svg viewBox="0 0 44 44" aria-hidden="true">

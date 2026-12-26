@@ -5,6 +5,7 @@ Le moteur est en Rust, compilé en WebAssembly ; le site est en React.
 
 Jeux :
 - **Yavalath** (2–3 joueurs, Cameron Browne) ;
+- **Trois** (prototype, 2 joueurs : duels à decks de 3 cartes, dont une choisie au draft) ;
 - **Tatamidoku** (solo, casse-tête de chiffres sur des tatamis, de 6×6 à 15×15) ;
 - **Renards menteurs** (solo, casse-tête de déduction : les hiboux disent vrai, les renards mentent) ;
 - **Bantu** (2–4 joueurs, Parker Brothers 1955, course sans dé où les pions d'une même rangée additionnent leurs numéros ; partie courte en option) ;

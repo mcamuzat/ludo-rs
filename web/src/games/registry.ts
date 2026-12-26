@@ -15,6 +15,8 @@ import { MyCabbagesBoard } from "./my-cabbages/Board";
 import { MY_CABBAGES_RULES } from "./my-cabbages/rules";
 import { FrousseBoard } from "./frousse/Board";
 import { FROUSSE_RULES } from "./frousse/rules";
+import { TroisBoard } from "./trois/Board";
+import { TROIS_RULES } from "./trois/rules";
 import { SilverScreenBoard } from "./silver-screen/Board";
 import { SILVER_SCREEN_RULES } from "./silver-screen/rules";
 import { ChumBoard } from "./chum/Board";
@@ -166,7 +168,7 @@ export interface LocalAssist {
 }
 
 /** How the home screen groups and illustrates a game. */
-export type GameFamily = "board" | "tiles" | "pairs" | "cards" | "modern" | "coins" | "trade";
+export type GameFamily = "board" | "tiles" | "pairs" | "cards" | "modern" | "coins" | "trade" | "prototype";
 
 export interface GameUi {
   id: string;
@@ -255,6 +257,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "cards-plotters", family: "modern", Board: PlottersBoard, rules: PLOTTERS_RULES },
   { id: "sisyphus-solo", family: "modern", solo: "puzzle", Board: SisyphusBoard, rules: SISYPHUS_RULES },
   { id: "tigre-euphrate-cartes", family: "modern", Board: TigreEuphrateCartesBoard, rules: TIGRE_EUPHRATE_CARTES_RULES },
+  { id: "trois", family: "prototype", Board: TroisBoard, rules: TROIS_RULES },
 ];
 
 export function gameUi(id: string): GameUi | undefined {

@@ -171,6 +171,7 @@ export const fr = {
       modern: "Jeux de cartes d'auteur",
       coins: "Jeux de pièces",
       trade: "Jeux d'échange",
+      prototype: "Prototypes",
       automaton: "Contre un automate",
       puzzles: "Puzzles",
     },

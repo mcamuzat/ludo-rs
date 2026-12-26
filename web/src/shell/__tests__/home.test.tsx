@@ -20,6 +20,7 @@ const CATALOG = [
   meta("cards-president", "Président"),
   meta("pennywise", "Pennywise"),
   meta("monad", "Monad"),
+  meta("trois", "Trois"),
   { ...meta("five-by-fifteen", "5×15"), minPlayers: 1, maxPlayers: 1, playerCounts: [1] },
 ];
 
@@ -58,6 +59,7 @@ describe("Home", () => {
       "Président",
       "Pennywise",
       "Monad",
+      "Trois",
     ]);
   });
 

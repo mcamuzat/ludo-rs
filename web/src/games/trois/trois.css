@@ -1,0 +1,27 @@
+.tr { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.tr-player { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.tr-lives { font-weight: 700; font-size: 1.15rem; color: #c8322b; font-variant-numeric: tabular-nums; }
+.tr-wins { color: var(--muted); font-variant-numeric: tabular-nums; }
+.tr-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; align-items: flex-start; }
+.tr-table { display: flex; flex-direction: column; align-items: center; gap: 10px; width: min(100%, 520px); border-radius: 16px; padding: 18px; }
+.tr-table p { margin: 0; text-align: center; }
+.tr-status { font-weight: 600; }
+.tr-slot { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 0; }
+.tr-slot figcaption { font-size: 0.8rem; opacity: 0.85; }
+.tr-last { display: flex; flex-direction: column; gap: 6px; }
+.tr-card { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px; width: 112px; height: 148px; padding: 10px 7px; border: 2px solid #4b4334; border-radius: 9px; background: #fbf8f1; color: #222; text-align: center; box-shadow: 0 1px 3px rgb(0 0 0 / 30%); font: inherit; }
+.tr-card strong { font-family: var(--f-display); }
+.tr-card small { font-size: 0.72rem; line-height: 1.25; }
+.tr-values { display: flex; gap: 8px; font-weight: 700; white-space: nowrap; }
+.tr-values .changed { color: #a3300f; text-decoration: underline; }
+.tr-card.small { width: 84px; height: 62px; padding: 6px 4px; gap: 3px; font-size: 0.82rem; }
+.tr-card.dimmed { opacity: 0.45; }
+.tr-card.chosen { outline: 3px solid var(--brass); outline-offset: 2px; }
+.tr-card.playable { cursor: pointer; transition: transform 0.12s; }
+.tr-card.playable:hover { transform: translateY(-4px); border-color: var(--brass); }
+.tr-back { justify-content: center; background: repeating-linear-gradient(45deg, #4a5d73 0 6px, #40516a 6px 12px); color: #fff; font-weight: 700; font-size: 1.4rem; }
+.tr-empty { background: transparent; border-style: dashed; border-color: currentColor; opacity: 0.35; box-shadow: none; }
+.tr-log { border-collapse: collapse; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.tr-log caption { color: var(--muted); padding-bottom: 4px; }
+.tr-log th, .tr-log td { padding: 3px 10px; border-bottom: 1px solid var(--line); text-align: center; }
+@media (prefers-reduced-motion: reduce) { .tr-card.playable { transition: none; } }
