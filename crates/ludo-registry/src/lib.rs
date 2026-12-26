@@ -58,6 +58,7 @@ static ENEMY_CHOCOLATIER: GameEntry<enemy_chocolatier::EnemyChocolatier> = GameE
 static KUROTE: GameEntry<kurote::Kurote> = GameEntry::new();
 static FIVE_BY_FIFTEEN: GameEntry<five_by_fifteen::FiveByFifteen> = GameEntry::new();
 static RENARDS_MENTEURS: GameEntry<renards_menteurs::RenardsMenteurs> = GameEntry::new();
+static TATAMIDOKU: GameEntry<tatamidoku::Tatamidoku> = GameEntry::new();
 static WU_HSING: GameEntry<wu_hsing::WuHsing> = GameEntry::new();
 static TEXAS_DEMONS: GameEntry<texas_demons::TexasDemons> = GameEntry::new();
 static NYSE: GameEntry<nyse::Nyse> = GameEntry::new();
@@ -132,6 +133,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &KUROTE,
     &FIVE_BY_FIFTEEN,
     &RENARDS_MENTEURS,
+    &TATAMIDOKU,
     &WU_HSING,
     &TEXAS_DEMONS,
     &NYSE,
@@ -171,6 +173,11 @@ mod tests {
     #[test]
     fn renards_menteurs_is_solo() {
         assert_eq!(find("renards-menteurs").unwrap().player_counts(), vec![1]);
+    }
+
+    #[test]
+    fn tatamidoku_is_solo() {
+        assert_eq!(find("tatamidoku").unwrap().player_counts(), vec![1]);
     }
 
     #[test]

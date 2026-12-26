@@ -395,6 +395,7 @@ dependencies = [
  "siberian-dice",
  "silver-screen",
  "sisyphus",
+ "tatamidoku",
  "texas-demons",
  "tigre-euphrate",
  "tigre-euphrate-cartes",
@@ -836,6 +837,17 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
+]
+
+[[package]]
+name = "tatamidoku"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

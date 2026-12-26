@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/ludo-core", "crates/ludo-registry", "crates/ludo-cli", "crates/ludo-wasm", "games/yavalath", "games/riichi", "games/pairs", "games/cards", "games/pennywise", "games/bantu", "games/monad", "games/volltreffer", "games/black-vienna", "games/cryptide", "games/black-pot", "games/manoever", "games/siberian-dice", "games/black-hole", "games/corporation", "games/twixt", "games/tigre-euphrate", "games/enemy-chocolatier", "games/kurote", "games/five-by-fifteen", "games/wu-hsing", "games/tigre-euphrate-cartes", "games/texas-demons", "games/nyse", "games/madcap", "games/ducks-in-a-bucket", "games/my-cabbages", "games/frousse", "games/silver-screen", "games/chum", "games/sisyphus", "games/renards-menteurs"]
+members = ["crates/ludo-core", "crates/ludo-registry", "crates/ludo-cli", "crates/ludo-wasm", "games/yavalath", "games/riichi", "games/pairs", "games/cards", "games/pennywise", "games/bantu", "games/monad", "games/volltreffer", "games/black-vienna", "games/cryptide", "games/black-pot", "games/manoever", "games/siberian-dice", "games/black-hole", "games/corporation", "games/twixt", "games/tigre-euphrate", "games/enemy-chocolatier", "games/kurote", "games/five-by-fifteen", "games/wu-hsing", "games/tigre-euphrate-cartes", "games/texas-demons", "games/nyse", "games/madcap", "games/ducks-in-a-bucket", "games/my-cabbages", "games/frousse", "games/silver-screen", "games/chum", "games/sisyphus", "games/renards-menteurs", "games/tatamidoku"]
 resolver = "2"
 
 [workspace.package]
@@ -15,6 +15,7 @@ serde_json = "1"
 ludo-core = { path = "crates/ludo-core" }
 yavalath = { path = "games/yavalath" }
 renards-menteurs = { path = "games/renards-menteurs" }
+tatamidoku = { path = "games/tatamidoku" }
 five-by-fifteen = { path = "games/five-by-fifteen" }
 bantu = { path = "games/bantu" }
 riichi = { path = "games/riichi" }

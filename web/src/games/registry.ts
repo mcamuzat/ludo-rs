@@ -138,6 +138,8 @@ import { SIBERIAN_DICE_RULES } from "./siberian-dice/rules";
 import { YavalathBoard } from "./yavalath/Board";
 import { RenardsMenteursBoard } from "./renards-menteurs/Board";
 import { RENARDS_MENTEURS_RULES } from "./renards-menteurs/rules";
+import { TatamidokuBoard } from "./tatamidoku/Board";
+import { TATAMIDOKU_RULES } from "./tatamidoku/rules";
 import { FiveByFifteenBoard } from "./five-by-fifteen/Board";
 import { FIVE_BY_FIFTEEN_RULES } from "./five-by-fifteen/rules";
 import { WuHsingBoard } from "./wu-hsing/Board";
@@ -183,6 +185,7 @@ export const GAME_UIS: GameUi[] = [
   { id: "yavalath", family: "board", Board: YavalathBoard },
   { id: "five-by-fifteen", family: "tiles", solo: "puzzle", Board: FiveByFifteenBoard, rules: FIVE_BY_FIFTEEN_RULES },
   { id: "renards-menteurs", family: "board", solo: "puzzle", Board: RenardsMenteursBoard, rules: RENARDS_MENTEURS_RULES },
+  { id: "tatamidoku", family: "tiles", solo: "puzzle", Board: TatamidokuBoard, rules: TATAMIDOKU_RULES },
   { id: "bantu", family: "board", Board: BantuBoard, rules: BANTU_RULES },
   { id: "black-pot", family: "board", Board: BlackPotBoard, rules: BLACK_POT_RULES },
   { id: "manoever", family: "board", Board: ManoeverBoard, rules: MANOEVER_RULES },
