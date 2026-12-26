@@ -136,6 +136,8 @@ import { ENEMY_CHOCOLATIER_RULES } from "./enemy-chocolatier/rules";
 import { CORPORATION_RULES } from "./corporation/rules";
 import { SIBERIAN_DICE_RULES } from "./siberian-dice/rules";
 import { YavalathBoard } from "./yavalath/Board";
+import { RenardsMenteursBoard } from "./renards-menteurs/Board";
+import { RENARDS_MENTEURS_RULES } from "./renards-menteurs/rules";
 import { FiveByFifteenBoard } from "./five-by-fifteen/Board";
 import { FIVE_BY_FIFTEEN_RULES } from "./five-by-fifteen/rules";
 import { WuHsingBoard } from "./wu-hsing/Board";
@@ -180,6 +182,7 @@ export interface GameUi {
 export const GAME_UIS: GameUi[] = [
   { id: "yavalath", family: "board", Board: YavalathBoard },
   { id: "five-by-fifteen", family: "tiles", solo: "puzzle", Board: FiveByFifteenBoard, rules: FIVE_BY_FIFTEEN_RULES },
+  { id: "renards-menteurs", family: "board", solo: "puzzle", Board: RenardsMenteursBoard, rules: RENARDS_MENTEURS_RULES },
   { id: "bantu", family: "board", Board: BantuBoard, rules: BANTU_RULES },
   { id: "black-pot", family: "board", Board: BlackPotBoard, rules: BLACK_POT_RULES },
   { id: "manoever", family: "board", Board: ManoeverBoard, rules: MANOEVER_RULES },

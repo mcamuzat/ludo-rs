@@ -1,0 +1,65 @@
+/* Renards menteurs: burrows in a night meadow. */
+.rm {
+  --rm-meadow: #24523a;
+  --rm-night: #163324;
+  --rm-earth: #33241a;
+  --rm-grass: #4d8a5a;
+  --rm-cream: #f6ecd6;
+  --rm-fox: #ee7d38;
+  --rm-owl: #f1e6cb;
+  --rm-near: #ffd45e;
+  --rm-wrong: #ff5a4a;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+  margin-inline: auto;
+}
+.rm-status { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.rm-grid {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  background: linear-gradient(var(--rm-meadow), var(--rm-night));
+  border: 2px solid #0e1f16;
+  border-radius: 16px;
+}
+.rm-burrow {
+  position: relative;
+  aspect-ratio: 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--rm-cream);
+  background: var(--rm-earth);
+  border: 0;
+  border-top: 2px solid var(--rm-grass);
+  border-radius: 12px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+.rm-clue { font: 700 clamp(1.1rem, 5.5vw, 1.7rem) / 1 var(--f-display); }
+.rm-burrow svg { width: 78%; height: auto; }
+.rm-fox, .rm-owl { color: #2a1c12; border-top-color: transparent; }
+.rm-fox .rm-clue, .rm-owl .rm-clue { font-size: clamp(0.9rem, 4vw, 1.25rem); }
+.rm-fox { background: var(--rm-fox); }
+.rm-owl { background: var(--rm-owl); }
+.rm-burrow[aria-disabled="true"] { cursor: default; }
+/* A burrow already shown: an inner frame, as if carved. */
+.rm-fixed::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 2px solid rgb(42 28 18 / 45%);
+  border-radius: 8px;
+  pointer-events: none;
+}
+.rm-near { box-shadow: 0 0 0 3px var(--rm-near); }
+.rm-wrong { box-shadow: 0 0 0 3px var(--rm-wrong); }
+.rm-burrow:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }

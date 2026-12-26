@@ -5,6 +5,7 @@ Le moteur est en Rust, compilé en WebAssembly ; le site est en React.
 
 Jeux :
 - **Yavalath** (2–3 joueurs, Cameron Browne) ;
+- **Renards menteurs** (solo, casse-tête de déduction : les hiboux disent vrai, les renards mentent) ;
 - **Bantu** (2–4 joueurs, Parker Brothers 1955, course sans dé où les pions d'une même rangée additionnent leurs numéros ; partie courte en option) ;
 - **Black-Pot** (2 joueurs ou 4 en équipes, Cogitas, alignements de 5 pions sur des cases que l'on atteint en combinant 3 dés avec + − × ÷) ;
 - **Das glorreiche Manöver** (2–4 joueurs, Roland Siegers / Schmidt 1992, course où un soldat avance d'autant plus loin qu'il est en retard et haut perché) ;
