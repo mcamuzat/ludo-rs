@@ -57,6 +57,7 @@ static TIGRE_EUPHRATE_CARTES: GameEntry<tigre_euphrate_cartes::TigreEuphrateCart
 static ENEMY_CHOCOLATIER: GameEntry<enemy_chocolatier::EnemyChocolatier> = GameEntry::new();
 static KUROTE: GameEntry<kurote::Kurote> = GameEntry::new();
 static FIVE_BY_FIFTEEN: GameEntry<five_by_fifteen::FiveByFifteen> = GameEntry::new();
+static CLOCHES_SIFFLETS: GameEntry<cloches_sifflets::ClochesSifflets> = GameEntry::new();
 static RENARDS_MENTEURS: GameEntry<renards_menteurs::RenardsMenteurs> = GameEntry::new();
 static TATAMIDOKU: GameEntry<tatamidoku::Tatamidoku> = GameEntry::new();
 static WU_HSING: GameEntry<wu_hsing::WuHsing> = GameEntry::new();
@@ -134,6 +135,7 @@ pub static GAMES: &[&dyn AnyGame] = &[
     &KUROTE,
     &FIVE_BY_FIFTEEN,
     &RENARDS_MENTEURS,
+    &CLOCHES_SIFFLETS,
     &TATAMIDOKU,
     &WU_HSING,
     &TEXAS_DEMONS,
@@ -175,6 +177,11 @@ mod tests {
     #[test]
     fn renards_menteurs_is_solo() {
         assert_eq!(find("renards-menteurs").unwrap().player_counts(), vec![1]);
+    }
+
+    #[test]
+    fn cloches_sifflets_is_solo() {
+        assert_eq!(find("cloches-sifflets").unwrap().player_counts(), vec![1]);
     }
 
     #[test]

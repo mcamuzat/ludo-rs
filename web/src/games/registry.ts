@@ -138,6 +138,8 @@ import { ENEMY_CHOCOLATIER_RULES } from "./enemy-chocolatier/rules";
 import { CORPORATION_RULES } from "./corporation/rules";
 import { SIBERIAN_DICE_RULES } from "./siberian-dice/rules";
 import { YavalathBoard } from "./yavalath/Board";
+import { ClochesSiffletsBoard } from "./cloches-sifflets/Board";
+import { CLOCHES_SIFFLETS_RULES } from "./cloches-sifflets/rules";
 import { RenardsMenteursBoard } from "./renards-menteurs/Board";
 import { RENARDS_MENTEURS_RULES } from "./renards-menteurs/rules";
 import { TatamidokuBoard } from "./tatamidoku/Board";
@@ -186,6 +188,7 @@ export interface GameUi {
 export const GAME_UIS: GameUi[] = [
   { id: "yavalath", family: "board", Board: YavalathBoard },
   { id: "five-by-fifteen", family: "tiles", solo: "puzzle", Board: FiveByFifteenBoard, rules: FIVE_BY_FIFTEEN_RULES },
+  { id: "cloches-sifflets", family: "board", solo: "puzzle", Board: ClochesSiffletsBoard, rules: CLOCHES_SIFFLETS_RULES },
   { id: "renards-menteurs", family: "board", solo: "puzzle", Board: RenardsMenteursBoard, rules: RENARDS_MENTEURS_RULES },
   { id: "tatamidoku", family: "tiles", solo: "puzzle", Board: TatamidokuBoard, rules: TATAMIDOKU_RULES },
   { id: "bantu", family: "board", Board: BantuBoard, rules: BANTU_RULES },

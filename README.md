@@ -7,6 +7,7 @@ Jeux :
 - **Yavalath** (2–3 joueurs, Cameron Browne) ;
 - **Trois** (prototype, 2 joueurs : duels à decks de 3 cartes, dont une choisie au draft) ;
 - **Tatamidoku** (solo, casse-tête de chiffres sur des tatamis, de 6×6 à 15×15) ;
+- **Cloches et sifflets** (solo, casse-tête proche du nonogramme : les lignes comptent les cloches, les colonnes les sifflets) ;
 - **Renards menteurs** (solo, casse-tête de déduction : les hiboux disent vrai, les renards mentent) ;
 - **Bantu** (2–4 joueurs, Parker Brothers 1955, course sans dé où les pions d'une même rangée additionnent leurs numéros ; partie courte en option) ;
 - **Black-Pot** (2 joueurs ou 4 en équipes, Cogitas, alignements de 5 pions sur des cases que l'on atteint en combinant 3 dés avec + − × ÷) ;

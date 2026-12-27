@@ -112,6 +112,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "cloches-sifflets"
+version = "0.1.0"
+dependencies = [
+ "ludo-core",
+ "rand 0.8.8",
+ "rand_chacha",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "console_error_panic_hook"
 version = "0.1.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -374,6 +385,7 @@ dependencies = [
  "black-vienna",
  "cards",
  "chum",
+ "cloches-sifflets",
  "corporation",
  "cryptide",
  "ducks-in-a-bucket",
