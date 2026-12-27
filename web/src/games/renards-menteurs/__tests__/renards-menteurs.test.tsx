@@ -50,9 +50,9 @@ describe("Renards menteurs board", () => {
     expect(html).toContain("1 sur 16");
   });
 
-  it("cycles fox, owl, nothing, and back with a right click", () => {
-    expect([nextMark("Blank"), nextMark("Fox"), nextMark("Owl")]).toEqual(["Fox", "Owl", "Blank"]);
-    expect([nextMark("Blank", true), nextMark("Owl", true), nextMark("Fox", true)]).toEqual(["Owl", "Fox", "Blank"]);
+  it("cycles owl, fox, nothing, and back with a right click", () => {
+    expect([nextMark("Blank"), nextMark("Owl"), nextMark("Fox")]).toEqual(["Owl", "Fox", "Blank"]);
+    expect([nextMark("Blank", true), nextMark("Fox", true), nextMark("Owl", true)]).toEqual(["Fox", "Owl", "Blank"]);
   });
 
   it("knows the four neighbours, not across the edge", () => {

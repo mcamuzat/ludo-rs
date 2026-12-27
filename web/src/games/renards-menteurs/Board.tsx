@@ -5,9 +5,9 @@ import "./renards-menteurs.css";
 
 const ANIMAL: Record<Mark, string> = { Blank: "sans marque", Owl: "hibou", Fox: "renard" };
 
-/** What a click writes: fox, then owl, then nothing. A right click goes the other way. */
+/** What a click writes: owl (the more common animal), then fox, then nothing. A right click goes the other way. */
 export function nextMark(mark: Mark, back = false): Mark {
-  const cycle: Mark[] = ["Blank", "Fox", "Owl"];
+  const cycle: Mark[] = ["Blank", "Owl", "Fox"];
   return cycle[(cycle.indexOf(mark) + (back ? 2 : 1)) % 3];
 }
 
@@ -145,7 +145,7 @@ export function RenardsMenteursBoard({ view, legalActions, me, submit, assist }:
             </button>
           </div>
           <p className="hint">
-            Les hiboux disent vrai, les renards mentent. Clique un terrier : renard, puis hibou, puis rien.
+            Les hiboux disent vrai, les renards mentent. Clique un terrier : hibou, puis renard, puis rien.
           </p>
         </>
       )}
